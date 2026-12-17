@@ -92,7 +92,7 @@ I study **Software Engineering at Xi'an Jiaotong University**. I write C++ for p
     <img src="./assets/icons/codex-light.svg" width="32" height="32" alt="Codex" title="Codex" />
   </picture> &nbsp;
   <img src="https://cdn.simpleicons.org/claude/D97757" width="32" height="32" alt="Claude Code" title="Claude Code" /> &nbsp;
-  <img src="https://codeforces.org/s/0/favicon-96x96.png" width="32" height="32" alt="Codeforces" title="Competitive programming" /> &nbsp;
+  <img src="./assets/icons/codeforces.svg" width="32" height="32" alt="Codeforces" title="Competitive programming" /> &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/minecraft-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/icons/minecraft-light.svg" />
