@@ -43,38 +43,79 @@ function rank({ commits, prs, issues, reviews, stars, followers }) {
   return { level: levels[thresholds.findIndex(value => percentile <= value)], percentile };
 }
 
+const themes = {
+  light: {
+    bg: "#f5f9fc", border: "#cddde9", title: "#19334c", text: "#29425a", muted: "#52667b",
+    accent: "#106d70", peak: "#578bb1", snow: "#c7e8f4", sun: "#ffb940", forest: "#286865",
+  },
+  dark: {
+    bg: "#131d33", border: "#303f5d", title: "#fff3d8", text: "#e1eaf8", muted: "#b0bfd7",
+    accent: "#87e1cf", peak: "#596aa1", snow: "#c5c6ee", sun: "#ffedb8", forest: "#335674",
+  },
+};
+
+function card(theme, title, content) {
+  const c = themes[theme];
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="402" height="210" viewBox="-6 -6 402 210" role="img" aria-labelledby="title">
+  <title id="title">${title}</title>
+  <path fill="${c.bg}" stroke="${c.border}" d="M8 .5H382V3.5H386.5V8H389.5V190H386.5V194.5H382V197.5H8V194.5H3.5V190H.5V8H3.5V3.5H8Z"/>
+  <g fill="${c.text}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14">
+    <text x="20" y="33" font-size="18" font-weight="700" fill="${c.title}">${title}</text>
+    ${content}
+  </g>
+</svg>\n`;
+}
+
 function statsSvg(theme, data) {
-  const dark = theme === "dark";
-  const c = dark
-    ? { bg: "#0d1b2a", border: "#27445d", title: "#67e8f9", text: "#d7e3ec", muted: "#8ca3b5", accent: "#86efac", track: "#1d3448" }
-    : { bg: "#f8fbff", border: "#bad5df", title: "#0e7490", text: "#243b53", muted: "#64748b", accent: "#16a34a", track: "#dcecf1" };
-  const rows = [["Commits", data.commits], ["Pull requests", data.prs], ["Issues", data.issues], ["Stars earned", data.stars]];
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-label="GitHub contribution statistics">
-  <rect x="1" y="1" width="558" height="248" rx="18" fill="${c.bg}" stroke="${c.border}"/>
-  <text x="28" y="43" fill="${c.title}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="700">GitHub contribution overview</text>
-  <circle cx="495" cy="63" r="38" fill="${c.track}"/><text x="495" y="72" text-anchor="middle" fill="${c.accent}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="27" font-weight="700">${data.rank.level}</text><text x="495" y="107" text-anchor="middle" fill="${c.muted}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600">Activity Grade</text><text x="495" y="122" text-anchor="middle" fill="${c.muted}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="9">top ${data.rank.percentile.toFixed(1)}%</text>
-  <text x="28" y="82" fill="${c.text}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="28" font-weight="700">${data.yearly}</text><text x="28" y="104" fill="${c.muted}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13">contributions in the last year</text>
-  ${rows.map(([label, value], i) => { const x = 28 + (i % 2) * 218; const y = 154 + Math.floor(i / 2) * 55; return `<circle cx="${x + 5}" cy="${y - 5}" r="5" fill="${c.accent}"/><text x="${x + 19}" y="${y}" fill="${c.text}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" font-weight="700">${value}</text><text x="${x + 19}" y="${y + 19}" fill="${c.muted}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">${label}</text>`; }).join("")}
-  <text x="532" y="231" text-anchor="end" fill="${c.muted}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">Activity Grade · github-readme-stats</text>
-</svg>`;
+  const c = themes[theme];
+  const metrics = [
+    ["Commits", data.commits], ["Pull requests", data.prs],
+    ["Issues", data.issues], ["Stars earned", data.stars],
+  ];
+  const rows = metrics.map(([label, value], i) => {
+    const x = 20 + (i % 2) * 190;
+    const y = 110 + Math.floor(i / 2) * 28;
+    return `<text x="${x}" y="${y}">${label}</text>
+    <text x="${x + 160}" y="${y}" text-anchor="end" font-weight="700">${value.toLocaleString("en-US")}</text>`;
+  }).join("\n    ");
+
+  return card(theme, "Contributions", `<g shape-rendering="crispEdges" transform="translate(278 16) scale(2)">
+      <path fill="${c.sun}" d="M28 0h5v1h2v2h1v5h-1v2h-2v1h-5v-1h-2V8h-1V3h1V1h2z"/>
+      <path fill="${c.peak}" d="M0 25h3v-3h3v-3h3v-3h3v-3h2v-3h3V7h3v3h3v3h2v3h3v3h3v-3h3v-3h3v3h3v3h3v3h3v5H0z"/>
+      <path fill="${c.snow}" d="M12 16v-3h2v-3h3V7h3v3h3v3h2v3h-4v-2h-3v3h-3v-2h-1v1z"/>
+      <path fill="${c.forest}" d="M0 24h6v-2h7v1h5v1h5v-2h6v-2h5v2h6v2h6v3H0z"/>
+    </g>
+    <text x="20" y="69" font-size="28" font-weight="700" fill="${c.accent}">${data.yearly.toLocaleString("en-US")}<tspan dx="8" font-size="14" font-weight="400" fill="${c.muted}">in the last year</tspan></text>
+    <path stroke="${c.border}" d="M20 84.5H370M20 153.5H370"/>
+    ${rows}
+    <text x="20" y="179">Activity Grade</text>
+    <text x="370" y="179" text-anchor="end" fill="${c.muted}"><tspan font-weight="700" fill="${c.accent}">${data.rank.level}</tspan> · top ${data.rank.percentile.toFixed(1)}%</text>`);
 }
 
 function languagesSvg(theme, languages) {
-  const dark = theme === "dark";
-  const c = dark
-    ? { bg: "#0d1b2a", border: "#27445d", title: "#67e8f9", text: "#d7e3ec", muted: "#8ca3b5", track: "#1d3448" }
-    : { bg: "#f8fbff", border: "#bad5df", title: "#0e7490", text: "#243b53", muted: "#64748b", track: "#dcecf1" };
-  const palette = ["#3572A5", "#f34b7d", "#f1e05a", "#A97BFF", "#00ADD8", "#89e051", "#e34c26", "#563d7c"];
+  const c = themes[theme];
+  const palette = ["#4988bc", "#e97250", "#e5b039", "#9275d4", "#3ba991", "#8eb74d", "#e477a2", "#4bb9d6"];
   let offset = 0;
-  const bar = languages.map((item, index) => { const width = 504 * item.ratio / 100; const part = `<rect x="${28 + offset}" y="66" width="${Math.max(width, .8).toFixed(2)}" height="13" fill="${palette[index]}"/>`; offset += width; return part; }).join("");
-  const rows = languages.map((item, index) => { const col = index % 2; const row = Math.floor(index / 2); const x = 28 + col * 254; const y = 113 + row * 31; return `<circle cx="${x + 5}" cy="${y - 5}" r="5" fill="${palette[index]}"/><text x="${x + 17}" y="${y}" fill="${c.text}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13">${escape(item.name)}</text><text x="${x + 224}" y="${y}" text-anchor="end" fill="${c.muted}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">${item.ratio.toFixed(1)}%</text>`; }).join("");
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-label="Top languages by public repository code volume">
-  <rect x="1" y="1" width="558" height="248" rx="18" fill="${c.bg}" stroke="${c.border}"/>
-  <text x="28" y="43" fill="${c.title}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="700">Most used languages</text>
-  <rect x="28" y="66" width="504" height="13" rx="6.5" fill="${c.track}"/><g clip-path="url(#bar)">${bar}</g><defs><clipPath id="bar"><rect x="28" y="66" width="504" height="13" rx="6.5"/></clipPath></defs>
-  ${rows}
-  <text x="532" y="231" text-anchor="end" fill="${c.muted}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">default GHS method · size_weight=1</text>
-</svg>`;
+  const bar = languages.map(({ ratio }, i) => {
+    const width = 350 * ratio / 100;
+    const part = `<rect x="${(20 + offset).toFixed(2)}" y="54" width="${width.toFixed(2)}" height="14" fill="${palette[i]}"/>`;
+    offset += width;
+    return part;
+  }).join("\n    ");
+
+  const rows = languages.map(({ name, ratio }, i) => {
+    const x = 20 + (i % 2) * 190;
+    const y = 100 + Math.floor(i / 2) * 26;
+    const percent = ratio < 0.05 ? "&lt;0.1%" : `${ratio.toFixed(1)}%`;
+    const label = name.length > 14 ? `${name.slice(0, 13)}…` : name;
+    return `<rect x="${x}" y="${y - 10}" width="9" height="9" fill="${palette[i]}"/>
+    <text x="${x + 16}" y="${y}">${escape(label)}</text>
+    <text x="${x + 160}" y="${y}" fill="${c.muted}" text-anchor="end">${percent}</text>`;
+  }).join("\n    ");
+
+  return card(theme, "Most used languages", `<rect x="20" y="54" width="350" height="14" fill="${c.border}"/>
+    ${bar}
+    ${rows}`);
 }
 
 const repos = await json(`https://api.github.com/users/${USER}/repos?per_page=100&type=owner`);

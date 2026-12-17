@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>Course books</title>
+  <path fill="#222945" d="M4 3h16v1h1v5h2v7h-2v5H3v-1H2v-5H1V8h2V4h1z"/>
+  <path fill="#8c62bf" d="M4 4h16v5H4z"/>
+  <path fill="#be94ec" d="M5 4h15v1H5z"/>
+  <path fill="#e46139" d="M2 10h20v5H2z"/>
+  <path fill="#ffad5c" d="M2 10h19v1H2z"/>
+  <path fill="#2b8993" d="M3 16h17v4H3z"/>
+  <path fill="#77d2c2" d="M4 16h16v1H4z"/>
+  <path fill="#fff0c8" d="M7 5h12v3H7zM3 11h15v3H3zm3 6h13v2H6z"/>
+  <path fill="#d4a36e" d="M7 7h12v1H7zM3 13h15v1H3zm3 5h11v1H3z"/>
+  <path fill="#f9bc39" d="M14 5h2v4h-2zM5 11h2v5H5z"/>
+</svg>

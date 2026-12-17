@@ -1,219 +1,122 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg" />
+    <img src="./assets/profile-banner-light.svg" width="100%" alt="Jimmy Wang — Algorithms, Systems &amp; Tools" />
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg" />
-  <img src="./assets/profile-banner-light.svg" width="100%" alt="Jimmy Wang — algorithms, systems and useful tools" />
-</picture>
+<p align="center">
+  <a href="https://github.com/JimmyWang0417"><strong>GitHub</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.cnblogs.com/wangjunrui"><strong>Blog</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:jimmywang0417@gmail.com"><strong>Email</strong></a>
+</p>
 
-<br />
+I study **Software Engineering at Xi'an Jiaotong University**. I write C++ for programming contests and turn tricky algorithms into templates I can explain and reuse. I also build redstone circuits in Minecraft.
 
-<a href="https://github.com/JimmyWang0417">GitHub</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://www.cnblogs.com/wangjunrui">Blog</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="mailto:jimmywang0417@gmail.com">Email</a>
+## Featured work
 
-<br /><br />
+<p>
+  <img align="left" src="./assets/icons/templates.svg" width="42" alt="" />
+  <a href="https://github.com/JimmyWang0417/Competitive-Programming-Templates/stargazers">
+    <img align="right" alt="Stars" src="https://img.shields.io/github/stars/JimmyWang0417/Competitive-Programming-Templates?style=flat&amp;label=%E2%98%85&amp;color=356775&amp;labelColor=294354" />
+  </a>
+  <strong><a href="https://github.com/JimmyWang0417/Competitive-Programming-Templates">Competitive Programming Templates</a></strong><br />
+  An MIT-licensed C++ library covering data structures, graphs, number theory, and polynomials.
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png" width="48" height="48" alt="C++" /><br />
-      <strong>C++</strong><br /><sub>algorithms &amp; systems</sub>
-    </td>
-    <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" width="48" height="48" alt="Python" /><br />
-      <strong>Python</strong><br /><sub>automation &amp; tooling</sub>
-    </td>
-    <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" width="48" height="48" alt="JavaScript" /><br />
-      <strong>JavaScript</strong><br /><sub>web &amp; dashboards</sub>
-    </td>
-    <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/markdown/markdown.png" width="48" height="48" alt="Markdown" /><br />
-      <strong>Markdown</strong><br /><sub>notes &amp; documentation</sub>
-    </td>
-    <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/linux/linux.png" width="48" height="48" alt="Linux" /><br />
-      <strong>Linux</strong><br /><sub>daily environment</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/minecraft-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/icons/minecraft-light.svg" />
-        <img src="./assets/icons/minecraft-light.svg" width="48" height="48" alt="Minecraft" />
-      </picture><br />
-      <strong>Minecraft</strong><br /><sub>redstone &amp; building</sub>
-    </td>
-    <td align="center">
-      <img src="https://codeforces.org/s/0/favicon-96x96.png" width="48" height="48" alt="Codeforces" />
-      <br />
-      <strong>Competitive Programming</strong><br /><sub>contests &amp; templates</sub>
-    </td>
-    <td align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/codex-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/icons/codex-light.svg" />
-        <img src="./assets/icons/codex-light.svg" width="48" height="48" alt="Codex" />
-      </picture><br />
-      <strong>Codex</strong><br /><sub>primary coding agent</sub>
-    </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude Code" /><br />
-      <strong>Claude Code</strong><br /><sub>coding agent</sub>
-    </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/git/F05032" width="48" height="48" alt="Git" /><br />
-      <strong>Git</strong><br /><sub>version control</sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <img align="left" src="./assets/icons/contests.svg" width="42" alt="" />
+  <a href="https://github.com/JimmyWang0417/Algorithm-Competitive-Codes/stargazers">
+    <img align="right" alt="Stars" src="https://img.shields.io/github/stars/JimmyWang0417/Algorithm-Competitive-Codes?style=flat&amp;label=%E2%98%85&amp;color=356775&amp;labelColor=294354" />
+  </a>
+  <strong><a href="https://github.com/JimmyWang0417/Algorithm-Competitive-Codes">Algorithm Competitive Codes</a></strong><br />
+  My solutions, experiments, and notes from programming contests and online judges.
+</p>
 
-</div>
+<p>
+  <img align="left" src="./assets/icons/monitor.svg" width="42" alt="" />
+  <a href="https://github.com/JimmyWang0417/oj-activity-monitor/stargazers">
+    <img align="right" alt="Stars" src="https://img.shields.io/github/stars/JimmyWang0417/oj-activity-monitor?style=flat&amp;label=%E2%98%85&amp;color=356775&amp;labelColor=294354" />
+  </a>
+  <strong><a href="https://github.com/JimmyWang0417/oj-activity-monitor">OJ Activity Monitor</a></strong><br />
+  A dashboard for tracking submissions and solved problems across online judges.
+</p>
 
-<br />
+<p>
+  <img align="left" src="./assets/icons/courses.svg" width="42" alt="" />
+  <a href="https://github.com/JimmyWang0417/XJTUSE-Courses/stargazers">
+    <img align="right" alt="Stars" src="https://img.shields.io/github/stars/JimmyWang0417/XJTUSE-Courses?style=flat&amp;label=%E2%98%85&amp;color=356775&amp;labelColor=294354" />
+  </a>
+  <strong><a href="https://github.com/JimmyWang0417/XJTUSE-Courses">XJTUSE Courses</a></strong><br />
+  Course notes and study materials for XJTU software engineering students.
+</p>
 
-<div align="center">
-  <h2>About me</h2>
-</div>
+## Open source contributions
 
-I enjoy turning hard algorithmic ideas into concise, reusable code. Most of my work lives around competitive programming, developer tools, Linux, and the occasional Minecraft redstone build.
+<p>
+  <img align="left" src="./assets/icons/toolbox.svg" width="42" alt="" />
+  <a href="https://github.com/yan-xiaoo/XJTUToolBox/stargazers">
+    <img align="right" alt="Stars" src="https://img.shields.io/github/stars/yan-xiaoo/XJTUToolBox?style=flat&amp;label=%E2%98%85&amp;color=356775&amp;labelColor=294354" />
+  </a>
+  <strong><a href="https://github.com/yan-xiaoo/XJTUToolBox">XJTUToolBox</a></strong> · Feature contributor
+  &nbsp;·&nbsp; <a href="https://github.com/yan-xiaoo/XJTUToolBox/commits?author=JimmyWang0417">My&nbsp;commits</a>
+  &nbsp;·&nbsp; <a href="https://github.com/yan-xiaoo/XJTUToolBox/network/members">Forks</a><br />
+  I improve Linux support, notifications, and AI assistants in this cross-platform campus app.
+</p>
 
-- 🎓 Software Engineering at Xi'an Jiaotong University
-- 🧩 Competitive programmer and algorithm enthusiast
-- 🛠️ Building with C++, Python, and JavaScript
-- 🤖 AI coding agents of choice: Codex and Claude Code
-- 🐧 Daily Linux user
-- ⚡ Minecraft redstone enjoyer
+<p>
+  <img align="left" src="./assets/icons/collection.svg" width="42" alt="" />
+  <a href="https://github.com/clyzcst/clyzcst.github.io/stargazers">
+    <img align="right" alt="Stars" src="https://img.shields.io/github/stars/clyzcst/clyzcst.github.io?style=flat&amp;label=%E2%98%85&amp;color=356775&amp;labelColor=294354" />
+  </a>
+  <strong><a href="https://github.com/clyzcst/clyzcst.github.io">BibleCollection</a></strong> · Project maintainer
+  &nbsp;·&nbsp; <a href="https://github.com/clyzcst/clyzcst.github.io/commits?author=JimmyWang0417">My&nbsp;commits</a><br />
+  I maintain the content workflow, site generator, theme, and GitHub Pages deployment.
+</p>
 
-<div align="center">
-  <h2>GitHub at a glance</h2>
-</div>
+## Tools & interests
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++" title="C++" /> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python" /> &nbsp;
+  <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" width="32" height="32" alt="JavaScript" title="JavaScript" /> &nbsp;
+  <img src="https://cdn.simpleicons.org/markdown/6089AD" width="32" height="32" alt="Markdown" title="Markdown" /> &nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" width="32" height="32" alt="Git" title="Git" /> &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" title="Linux" /> &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/codex-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/icons/codex-light.svg" />
+    <img src="./assets/icons/codex-light.svg" width="32" height="32" alt="Codex" title="Codex" />
+  </picture> &nbsp;
+  <img src="https://cdn.simpleicons.org/claude/D97757" width="32" height="32" alt="Claude Code" title="Claude Code" /> &nbsp;
+  <img src="https://codeforces.org/s/0/favicon-96x96.png" width="32" height="32" alt="Codeforces" title="Competitive programming" /> &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/minecraft-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/icons/minecraft-light.svg" />
+    <img src="./assets/icons/minecraft-light.svg" width="32" height="32" alt="Minecraft" title="Minecraft redstone" />
+  </picture>
+</p>
+
+I use Python for automation and JavaScript for dashboards. I work on Linux, mostly with Codex and sometimes with Claude Code.
+
+## GitHub at a glance
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
-    <img width="49%" alt="Jimmy Wang's GitHub contribution statistics and Activity Grade" src="./assets/github-stats-light.svg" />
+    <img width="402" alt="Jimmy Wang's GitHub contributions and Activity Grade" src="./assets/github-stats-light.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/top-languages-light.svg" />
-    <img width="49%" alt="Most used languages across Jimmy Wang's public repositories" src="./assets/top-languages-light.svg" />
+    <img width="402" alt="Most used languages across Jimmy Wang's public repositories" src="./assets/top-languages-light.svg" />
   </picture>
-</div>
+</p>
 
-<div align="center">
-  <sub>Updated automatically every day · Activity Grade follows the <a href="https://github.com/anuraghazra/github-readme-stats#github-stats-card">github-readme-stats</a> algorithm · Languages use its default byte-count method.</sub>
-</div>
-
-<div align="center">
-  <h2>Featured work</h2>
-</div>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 · <a href="https://github.com/JimmyWang0417/Competitive-Programming-Templates">Competitive Programming Templates</a></h3>
-      <p>A compact, documented C++ template library for contests—from data structures and graph theory to number theory and polynomials.</p>
-      <p>
-        <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" />
-        <img alt="Algorithms" src="https://img.shields.io/badge/Algorithms-0E7490?style=flat-square" />
-        <img alt="Templates" src="https://img.shields.io/badge/Templates-16A34A?style=flat-square" />
-        <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-7C3AED?style=flat-square" />
-      </p>
-      <p><a href="https://github.com/JimmyWang0417/Competitive-Programming-Templates/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/JimmyWang0417/Competitive-Programming-Templates?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 · <a href="https://github.com/JimmyWang0417/Algorithm-Competitive-Codes">Algorithm Competitive Codes</a></h3>
-      <p>My long-running collection of solutions, experiments, and notes from online judges and programming contests.</p>
-      <p>
-        <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" />
-        <img alt="Online Judges" src="https://img.shields.io/badge/Online_Judges-B91C1C?style=flat-square" />
-        <img alt="Problem Solving" src="https://img.shields.io/badge/Problem_Solving-7C3AED?style=flat-square" />
-        <img alt="Code Archive" src="https://img.shields.io/badge/Code_Archive-475569?style=flat-square" />
-      </p>
-      <p><a href="https://github.com/JimmyWang0417/Algorithm-Competitive-Codes/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/JimmyWang0417/Algorithm-Competitive-Codes?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 · <a href="https://github.com/JimmyWang0417/oj-activity-monitor">OJ Activity Monitor</a></h3>
-      <p>A browser-based dashboard for tracking recent submissions and solved problems across multiple online judges.</p>
-      <p>
-        <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" />
-        <img alt="Multi OJ" src="https://img.shields.io/badge/Multi--OJ-DC2626?style=flat-square" />
-        <img alt="Dashboard" src="https://img.shields.io/badge/Dashboard-0284C7?style=flat-square" />
-        <img alt="Browser Tool" src="https://img.shields.io/badge/Browser_Tool-16A34A?style=flat-square" />
-      </p>
-      <p><a href="https://github.com/JimmyWang0417/oj-activity-monitor/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/JimmyWang0417/oj-activity-monitor?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 · <a href="https://github.com/JimmyWang0417/XJTUSE-Courses">XJTUSE Courses</a></h3>
-      <p>Course documents and learning resources collected for Software Engineering students at XJTU.</p>
-      <p>
-        <img alt="Course Notes" src="https://img.shields.io/badge/Course_Notes-0E7490?style=flat-square" />
-        <img alt="Resources" src="https://img.shields.io/badge/Resources-16A34A?style=flat-square" />
-        <img alt="XJTU" src="https://img.shields.io/badge/XJTU-991B1B?style=flat-square" />
-        <img alt="Software Engineering" src="https://img.shields.io/badge/Software_Engineering-7C3AED?style=flat-square" />
-      </p>
-      <p><a href="https://github.com/JimmyWang0417/XJTUSE-Courses/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/JimmyWang0417/XJTUSE-Courses?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a></p>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <h2>Core contributions</h2>
-</div>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/yan-xiaoo/XJTUToolBox">XJTUToolBox</a></h3>
-      <p>A widely used campus toolbox for attendance, timetables, course evaluation, and other XJTU services. My work focuses on Linux support, notification sources, AI assistants, and cross-platform reliability.</p>
-      <p>
-        <img alt="Feature Contributor" src="https://img.shields.io/badge/Role-Feature_Contributor-7C3AED?style=flat-square" />
-        <img alt="Linux and AI" src="https://img.shields.io/badge/Focus-Linux_%26_AI-0E7490?style=flat-square" />
-        <img alt="15 commits" src="https://img.shields.io/badge/Contributions-15_commits-16A34A?style=flat-square" />
-        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" />
-        <img alt="XJTU" src="https://img.shields.io/badge/XJTU-991B1B?style=flat-square" />
-        <a href="https://github.com/yan-xiaoo/XJTUToolBox/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/yan-xiaoo/XJTUToolBox?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
-        <a href="https://github.com/yan-xiaoo/XJTUToolBox/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/yan-xiaoo/XJTUToolBox?style=flat-square&amp;label=Forks&amp;color=0284C7" /></a>
-      </p>
-      <p><a href="https://github.com/yan-xiaoo/XJTUToolBox/commits?author=JimmyWang0417"><strong>View my contributions →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/clyzcst/clyzcst.github.io">BibleCollection</a></h3>
-      <p>A maintained collection site and supporting toolchain for curated community content. I maintain its content workflow, site generation, theme integration, and GitHub Pages deployment.</p>
-      <p>
-        <img alt="Project Maintainer" src="https://img.shields.io/badge/Role-Project_Maintainer-7C3AED?style=flat-square" />
-        <img alt="Content and Deployment" src="https://img.shields.io/badge/Focus-Content_%26_Deployment-B45309?style=flat-square" />
-        <img alt="35 commits" src="https://img.shields.io/badge/Contributions-35_commits-16A34A?style=flat-square" />
-        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" />
-        <a href="https://github.com/clyzcst/clyzcst.github.io/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/clyzcst/clyzcst.github.io?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
-      </p>
-      <p><a href="https://github.com/clyzcst/clyzcst.github.io/commits?author=JimmyWang0417"><strong>View my contributions →</strong></a></p>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <h2>What I care about</h2>
-</div>
-
-<div align="center">
-
-| Clear abstractions | Reliable tooling | Knowledge sharing |
-| :---: | :---: | :---: |
-| Small interfaces, strong guarantees, and code that stays readable under contest pressure. | Tools that remove repetitive work and make useful information easier to reach. | Templates, notes, and projects that remain understandable after the problem is solved. |
-
-</div>
-
-<br />
-
-<div align="center">
-  <sub>Thanks for stopping by. Feel free to explore the repositories or say hello.</sub>
-</div>
+<p align="center">
+  Updated daily · <a href="https://github.com/anuraghazra/github-readme-stats#github-stats-card">Activity Grade methodology</a> · Languages by bytes of code
+</p>

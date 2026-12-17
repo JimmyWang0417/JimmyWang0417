@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>Contest trophy</title>
+  <path fill="#422939" d="M5 3h14v2h4v6h-2v2h-4v2h-3v3h4v4H6v-4h4v-3H7v-2H3v-2H1V5h4zm0 5H3v2h2zm14 0v2h2V8z" fill-rule="evenodd"/>
+  <path fill="#ec8a29" d="M6 4h12v7h-1v1h-1v1h-2v1h-1v5h-2v-5H9v-1H8v-1H7v-1H6z"/>
+  <path fill="#ffd252" d="M6 4h10v7h-1v1h-2v1H9v-1H8v-1H7v-1H6zM2 6h4v1H3v3H2zm16 0h4v4h-1V7h-3zM3 10h2v1H3zm16 0h2v1h-2zM5 11h2v1H5zm12 0h2v1h-2z"/>
+  <path fill="#fff6b1" d="M6 4h12v1H6zM7 6h2v4H7zm2 4h1v1H9zM11 15h1v3h-1z"/>
+  <path fill="#9c533a" d="M7 19h10v2H7z"/>
+  <path fill="#ffce62" d="M10 19h4v2h-4z"/>
+</svg>

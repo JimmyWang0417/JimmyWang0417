@@ -1,8 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-label="GitHub contribution statistics">
-  <rect x="1" y="1" width="558" height="248" rx="18" fill="#f8fbff" stroke="#bad5df"/>
-  <text x="28" y="43" fill="#0e7490" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="700">GitHub contribution overview</text>
-  <circle cx="495" cy="63" r="38" fill="#dcecf1"/><text x="495" y="72" text-anchor="middle" fill="#16a34a" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="27" font-weight="700">B+</text><text x="495" y="107" text-anchor="middle" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600">Activity Grade</text><text x="495" y="122" text-anchor="middle" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="9">top 49.4%</text>
-  <text x="28" y="82" fill="#243b53" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="28" font-weight="700">1182</text><text x="28" y="104" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13">contributions in the last year</text>
-  <circle cx="33" cy="149" r="5" fill="#16a34a"/><text x="47" y="154" fill="#243b53" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" font-weight="700">638</text><text x="47" y="173" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Commits</text><circle cx="251" cy="149" r="5" fill="#16a34a"/><text x="265" y="154" fill="#243b53" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" font-weight="700">69</text><text x="265" y="173" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Pull requests</text><circle cx="33" cy="204" r="5" fill="#16a34a"/><text x="47" y="209" fill="#243b53" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" font-weight="700">20</text><text x="47" y="228" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Issues</text><circle cx="251" cy="204" r="5" fill="#16a34a"/><text x="265" y="209" fill="#243b53" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" font-weight="700">27</text><text x="265" y="228" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Stars earned</text>
-  <text x="532" y="231" text-anchor="end" fill="#64748b" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">Activity Grade · github-readme-stats</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="402" height="210" viewBox="-6 -6 402 210" role="img" aria-labelledby="title">
+  <title id="title">Contributions</title>
+  <path fill="#f5f9fc" stroke="#cddde9" d="M8 .5H382V3.5H386.5V8H389.5V190H386.5V194.5H382V197.5H8V194.5H3.5V190H.5V8H3.5V3.5H8Z"/>
+  <g fill="#29425a" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14">
+    <text x="20" y="33" font-size="18" font-weight="700" fill="#19334c">Contributions</text>
+    <g shape-rendering="crispEdges" transform="translate(278 16) scale(2)">
+      <path fill="#ffb940" d="M28 0h5v1h2v2h1v5h-1v2h-2v1h-5v-1h-2V8h-1V3h1V1h2z"/>
+      <path fill="#578bb1" d="M0 25h3v-3h3v-3h3v-3h3v-3h2v-3h3V7h3v3h3v3h2v3h3v3h3v-3h3v-3h3v3h3v3h3v3h3v5H0z"/>
+      <path fill="#c7e8f4" d="M12 16v-3h2v-3h3V7h3v3h3v3h2v3h-4v-2h-3v3h-3v-2h-1v1z"/>
+      <path fill="#286865" d="M0 24h6v-2h7v1h5v1h5v-2h6v-2h5v2h6v2h6v3H0z"/>
+    </g>
+    <text x="20" y="69" font-size="28" font-weight="700" fill="#106d70">1,183<tspan dx="8" font-size="14" font-weight="400" fill="#52667b">in the last year</tspan></text>
+    <path stroke="#cddde9" d="M20 84.5H370M20 153.5H370"/>
+    <text x="20" y="110">Commits</text>
+    <text x="180" y="110" text-anchor="end" font-weight="700">640</text>
+    <text x="210" y="110">Pull requests</text>
+    <text x="370" y="110" text-anchor="end" font-weight="700">69</text>
+    <text x="20" y="138">Issues</text>
+    <text x="180" y="138" text-anchor="end" font-weight="700">20</text>
+    <text x="210" y="138">Stars earned</text>
+    <text x="370" y="138" text-anchor="end" font-weight="700">27</text>
+    <text x="20" y="179">Activity Grade</text>
+    <text x="370" y="179" text-anchor="end" fill="#52667b"><tspan font-weight="700" fill="#106d70">B+</tspan> · top 49.3%</text>
+  </g>
 </svg>

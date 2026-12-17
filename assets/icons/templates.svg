@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>Code handbook</title>
+  <path fill="#182f49" d="M5 2h16v17h-1v3H5v-1H3V4h2z"/>
+  <path fill="#23788a" d="M5 3h15v14H5z"/>
+  <path fill="#41b6ae" d="M6 3h13v13H6z"/>
+  <path fill="#97e6c9" d="M6 3h13v1H6zM4 5h1v11H4z"/>
+  <path fill="#236178" d="M7 3h1v14H7z"/>
+  <path fill="#fff7d9" d="M11 7h2v2h-2v2h2v2h-2v-2H9V9h2zm3 0h2v2h2v2h-2v2h-2v-2h2V9h-2z"/>
+  <path fill="#ffebbb" d="M5 18h14v3H5z"/>
+  <path fill="#d69964" d="M5 19h14v1H5z"/>
+  <path fill="#e95338" d="M14 18h3v5h-1v-1h-1v1h-1z"/>
+</svg>
