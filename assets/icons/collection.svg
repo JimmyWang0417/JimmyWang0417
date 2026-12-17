@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
-  <title>Open book</title>
-  <path fill="#252944" d="M3 4h7v1h4V4h7v2h2v14h-9v1h-4v-1H1V6h2z"/>
-  <path fill="#8660b9" d="M2 7h20v12h-9v1h-2v-1H2z"/>
-  <path fill="#d39b61" d="M3 6h7v1h4V6h7v12h-7v1h-4v-1H3z"/>
-  <path fill="#fff2c9" d="M4 5h6v1h1v11h-1v-1H4zm16 0v11h-6v1h-1V6h1V5z"/>
-  <path fill="#bc854e" d="M5 8h4v1H5zm0 3h5v1H5zm0 2h4v1H5zm9-2h5v1h-5zm1 2h4v1h-4z"/>
-  <path fill="#ea503c" d="M15 5h3v5h-1V9h-1v1h-1z"/>
-</svg>
