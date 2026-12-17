@@ -191,7 +191,7 @@ I enjoy turning hard algorithmic ideas into concise, reusable code. Most of my w
         <a href="https://github.com/yan-xiaoo/XJTUToolBox/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/yan-xiaoo/XJTUToolBox?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
         <a href="https://github.com/yan-xiaoo/XJTUToolBox/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/yan-xiaoo/XJTUToolBox?style=flat-square&amp;label=Forks&amp;color=0284C7" /></a>
       </p>
-      <p><a href="https://github.com/yan-xiaoo/XJTUToolBox/commits?author=JimmyWang0417"><strong>View my contributions →</strong></a></p>
+      <p><a href="https://github.com/yan-xiaoo/XJTUToolBox/commits?author=JimmyWang0417"><strong>View my contribu&shy;tions →</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <p>
@@ -203,7 +203,7 @@ I enjoy turning hard algorithmic ideas into concise, reusable code. Most of my w
         <a href="https://github.com/xjtu-dzhz/dzhz/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/xjtu-dzhz/dzhz?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
         <a href="https://github.com/xjtu-dzhz/dzhz/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/xjtu-dzhz/dzhz?style=flat-square&amp;label=Forks&amp;color=0284C7" /></a>
       </p>
-      <p><a href="https://github.com/xjtu-dzhz/dzhz/issues?q=is%3Aissue%20author%3AJimmyWang0417"><strong>View my contributions →</strong></a></p>
+      <p><a href="https://github.com/xjtu-dzhz/dzhz/issues?q=is%3Aissue%20author%3AJimmyWang0417"><strong>View my contribu&shy;tions →</strong></a></p>
     </td>
   </tr>
 </table>
