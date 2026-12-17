@@ -172,24 +172,38 @@ I enjoy turning hard algorithmic ideas into concise, reusable code. Most of my w
     <td width="50%" valign="top">
       <h3><a href="https://github.com/yan-xiaoo/XJTUToolBox">XJTU<wbr>ToolBox</a></h3>
       <p><a href="https://github.com/yan-xiaoo/XJTUToolBox"><img src="./assets/xjtu-toolbox.svg" width="100%" alt="XJTUToolBox on a laptop beside a red toolbox" /></a></p>
-      <p>A desktop app for XJTU timetables, attendance, and course evaluations. I work on Linux support, campus notifications, and AI assistants.</p>
-      <p>
-        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" />
-        <a href="https://github.com/yan-xiaoo/XJTUToolBox/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/yan-xiaoo/XJTUToolBox?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
-        <a href="https://github.com/yan-xiaoo/XJTUToolBox/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/yan-xiaoo/XJTUToolBox?style=flat-square&amp;label=Forks&amp;color=0284C7" /></a>
-      </p>
-      <p><a href="https://github.com/yan-xiaoo/XJTUToolBox/commits?author=JimmyWang0417"><strong>My commits</strong></a></p>
+      <p>A widely used campus toolbox for attendance, timetables, course evaluation, and other XJTU services. My work focuses on Linux support, notification sources, AI assistants, and cross-platform reliability.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/xjtu-dzhz/dzhz" title="xjtu-dzhz/dzhz">岱宗盒子 dzhz</a></h3>
       <p><a href="https://github.com/xjtu-dzhz/dzhz"><img src="./assets/dzhz.svg" width="100%" alt="岱宗盒子 — a mobile timetable by the campus gate" /></a></p>
       <p>An XJTU app for grades, schedules, and library bookings. I’m porting it to HarmonyOS and reporting layout and privacy issues.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <p>
+        <img alt="Feature Contributor" src="https://img.shields.io/badge/Role-Feature_Contributor-7C3AED?style=flat-square" />
+        <img alt="Linux and AI" src="https://img.shields.io/badge/Focus-Linux_%26_AI-0E7490?style=flat-square" /><br />
+        <img alt="15 commits" src="https://img.shields.io/badge/Contributions-15_commits-16A34A?style=flat-square" />
+        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" />
+        <img alt="XJTU" src="https://img.shields.io/badge/XJTU-991B1B?style=flat-square" /><br />
+        <a href="https://github.com/yan-xiaoo/XJTUToolBox/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/yan-xiaoo/XJTUToolBox?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
+        <a href="https://github.com/yan-xiaoo/XJTUToolBox/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/yan-xiaoo/XJTUToolBox?style=flat-square&amp;label=Forks&amp;color=0284C7" /></a>
+      </p>
+      <p><a href="https://github.com/yan-xiaoo/XJTUToolBox/commits?author=JimmyWang0417"><strong>View my contributions →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <img alt="Team Member" src="https://img.shields.io/badge/Role-Team_Member-7C3AED?style=flat-square" />
+        <img alt="HarmonyOS" src="https://img.shields.io/badge/Focus-HarmonyOS-B45309?style=flat-square" /><br />
+        <img alt="3 issues" src="https://img.shields.io/badge/Contributions-3_issues-16A34A?style=flat-square" />
         <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7254B8?style=flat-square&amp;logo=kotlin&amp;logoColor=white" />
+        <img alt="XJTU" src="https://img.shields.io/badge/XJTU-991B1B?style=flat-square" /><br />
         <a href="https://github.com/xjtu-dzhz/dzhz/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/xjtu-dzhz/dzhz?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
         <a href="https://github.com/xjtu-dzhz/dzhz/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/xjtu-dzhz/dzhz?style=flat-square&amp;label=Forks&amp;color=0284C7" /></a>
       </p>
-      <p><a href="https://github.com/xjtu-dzhz/dzhz/issues?q=is%3Aissue%20author%3AJimmyWang0417"><strong>My reports</strong></a></p>
+      <p><a href="https://github.com/xjtu-dzhz/dzhz/issues?q=is%3Aissue%20author%3AJimmyWang0417"><strong>View my contributions →</strong></a></p>
     </td>
   </tr>
 </table>
