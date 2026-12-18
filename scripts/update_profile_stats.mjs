@@ -7,10 +7,10 @@ const USER = "JimmyWang0417";
 const headers = { Accept: "application/vnd.github+json", "User-Agent": `${USER}-profile-readme` };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
-async function json(path) {
+async function json(path, options = {}) {
   const url = `https://api.github.com/${path}`;
   for (let attempt = 0; ; attempt++) {
-    const response = await fetch(url, { headers });
+    const response = await fetch(url, { headers, ...options });
     if (response.ok) {
       const data = await response.json();
       if (!data.incomplete_results) return data;
@@ -34,6 +34,26 @@ async function json(path) {
 async function search(query, kind = "issues") {
   const data = await json(`search/${kind}?q=${encodeURIComponent(query + " is:public")}&per_page=1`);
   return data.total_count;
+}
+
+async function discussionCount(repo) {
+  // Count threads once even when the author replies. Exclude mere mentions.
+  const scope = `repo:${repo} is:public`;
+  const query = `query($created: String!, $replied: String!, $both: String!) {
+    created: search(type: DISCUSSION, query: $created, first: 1) { discussionCount }
+    replied: search(type: DISCUSSION, query: $replied, first: 1) { discussionCount }
+    both: search(type: DISCUSSION, query: $both, first: 1) { discussionCount }
+  }`;
+  const variables = {
+    created: `${scope} author:${USER}`,
+    replied: `${scope} commenter:${USER}`,
+    both: `${scope} author:${USER} commenter:${USER}`,
+  };
+  const { data, errors } = await json("graphql", {
+    method: "POST", body: JSON.stringify({ query, variables }),
+  });
+  if (errors?.length) throw new Error(errors[0].message);
+  return data.created.discussionCount + data.replied.discussionCount - data.both.discussionCount;
 }
 
 function escape(value) {
@@ -160,7 +180,8 @@ for (const repo of ["yan-xiaoo/XJTUToolBox", "xjtu-dzhz/dzhz"]) {
   for await (const _ of pages(json, `repos/${repo}/commits?author=${USER}`)) commits++;
   const prs = await search(`repo:${repo} author:${USER} is:pr`);
   const issues = await search(`repo:${repo} author:${USER} is:issue`);
-  readme = renderContribution(readme, repo, USER, { commits, prs, issues });
+  const discussions = await discussionCount(repo);
+  readme = renderContribution(readme, repo, USER, { commits, prs, issues, discussions });
 }
 
 const history = await authoredCommits(json, USER, repos);

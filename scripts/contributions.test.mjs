@@ -66,3 +66,14 @@ test("split large commit searches into disjoint date ranges", async () => {
   assert.equal(ranges.length, 2);
   assert.equal(Date.parse(ranges[1][1]) - Date.parse(ranges[0][2]), 86400000);
 });
+
+test("discussions work as a primary or additional contribution link", () => {
+  const source = "<!-- org/a badge --><!-- /badge --><!-- org/a links --><!-- /links -->";
+  const one = renderContribution(source, "org/a", "me", { discussions: 1 });
+  assert.match(one, /1_discussion-/);
+  assert.match(one, /discussions\?discussions_q=involves%3Ame/);
+  const multi = renderContribution(one, "org/a", "me", { issues: 4, discussions: 3 });
+  assert.match(multi, /4_issues-/);
+  assert.match(multi, /3 discussions</);
+  assert.equal(renderContribution(multi, "org/a", "me", { discussions: 0 }), source);
+});

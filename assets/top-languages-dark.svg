@@ -4,13 +4,13 @@
   <g fill="#e1eaf8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14">
     <text x="20" y="33" font-size="18" font-weight="700" fill="#fff3d8">Most used languages</text>
     <rect x="20" y="54" width="350" height="14" fill="#303f5d"/>
-    <rect x="20.00" y="54" width="253.45" height="14" fill="#4988bc"/>
-    <rect x="273.45" y="54" width="40.41" height="14" fill="#e97250"/>
-    <rect x="313.86" y="54" width="26.35" height="14" fill="#e5b039"/>
-    <rect x="340.21" y="54" width="7.92" height="14" fill="#9275d4"/>
-    <rect x="348.13" y="54" width="7.53" height="14" fill="#3ba991"/>
+    <rect x="20.00" y="54" width="253.44" height="14" fill="#4988bc"/>
+    <rect x="273.44" y="54" width="40.41" height="14" fill="#e97250"/>
+    <rect x="313.85" y="54" width="26.35" height="14" fill="#e5b039"/>
+    <rect x="340.20" y="54" width="7.92" height="14" fill="#9275d4"/>
+    <rect x="348.12" y="54" width="7.54" height="14" fill="#3ba991"/>
     <rect x="355.67" y="54" width="3.43" height="14" fill="#8eb74d"/>
-    <rect x="359.09" y="54" width="2.25" height="14" fill="#e477a2"/>
+    <rect x="359.10" y="54" width="2.25" height="14" fill="#e477a2"/>
     <rect x="361.35" y="54" width="2.11" height="14" fill="#4bb9d6"/>
     <rect x="20" y="90" width="9" height="9" fill="#4988bc"/>
     <text x="36" y="100">C++</text>

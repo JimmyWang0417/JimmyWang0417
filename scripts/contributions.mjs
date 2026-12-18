@@ -103,12 +103,13 @@ export async function languagesFor(json, commits, cache) {
     .slice(0, 8).map(([name, lines]) => ({ name, ratio: 100 * lines / total }));
 }
 
-export function renderContribution(readme, repo, user, { commits, prs, issues }) {
+export function renderContribution(readme, repo, user, { commits, prs, issues, discussions }) {
   const base = `https://github.com/${repo}`;
   const types = [
     [commits, "commit", `${base}/commits?author=${user}`],
     [prs, "PR", `${base}/pulls?q=is%3Apr%20author%3A${user}`],
     [issues, "issue", `${base}/issues?q=is%3Aissue%20author%3A${user}`],
+    [discussions, "discussion", `${base}/discussions?discussions_q=involves%3A${user}`],
   ].filter(([count]) => count > 0).map(([count, unit, url]) => ({
     label: `${count} ${unit}${count === 1 ? "" : "s"}`, url,
   }));
