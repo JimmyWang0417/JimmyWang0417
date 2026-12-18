@@ -1,4 +1,5 @@
 import { authoredCommits, languagesFor, pages, renderContribution } from "./contributions.mjs";
+import { setTimeout as sleep } from "node:timers/promises";
 import { tmpdir } from "node:os";
 import fs from "node:fs/promises";
 
@@ -8,11 +9,26 @@ if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITH
 
 async function json(path) {
   const url = `https://api.github.com/${path}`;
-  const response = await fetch(url, { headers });
-  if (!response.ok) throw new Error(`${response.status} ${response.statusText}: ${url}`);
-  const data = await response.json();
-  if (data.incomplete_results) throw new Error(`Incomplete search: ${url}`);
-  return data;
+  for (let attempt = 0; ; attempt++) {
+    const response = await fetch(url, { headers });
+    if (response.ok) {
+      const data = await response.json();
+      if (!data.incomplete_results) return data;
+      if (attempt >= 3) throw new Error(`Incomplete search: ${url}`);
+      await sleep(5000);
+      continue;
+    }
+    const message = (await response.json().catch(() => ({}))).message ?? response.statusText;
+    const limited = response.status === 429 || (response.status === 403 &&
+      (response.headers.get("x-ratelimit-remaining") === "0" || /rate limit/i.test(message)));
+    const reset = Number(response.headers.get("x-ratelimit-reset")) - Date.now() / 1000;
+    const delay = limited ? Math.max(60, Number(response.headers.get("retry-after")), reset + 2) : 5;
+    if (attempt >= 3 || delay > 125 || (!limited && response.status < 500)) {
+      throw new Error(`${response.status} ${message}: ${url}`);
+    }
+    console.log(`GitHub API ${response.status}, retrying in ${Math.ceil(delay)}s`);
+    await sleep(Math.ceil(delay) * 1000);
+  }
 }
 
 async function search(query, kind = "issues") {
