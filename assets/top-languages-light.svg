@@ -4,12 +4,12 @@
   <g fill="#29425a" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14">
     <text x="20" y="33" font-size="18" font-weight="700" fill="#19334c">Most used languages</text>
     <rect x="20" y="54" width="350" height="14" fill="#cddde9"/>
-    <rect x="20.00" y="54" width="253.54" height="14" fill="#4988bc"/>
-    <rect x="273.54" y="54" width="40.42" height="14" fill="#e97250"/>
-    <rect x="313.96" y="54" width="26.36" height="14" fill="#e5b039"/>
-    <rect x="340.32" y="54" width="7.93" height="14" fill="#9275d4"/>
-    <rect x="348.25" y="54" width="7.42" height="14" fill="#3ba991"/>
-    <rect x="355.66" y="54" width="3.43" height="14" fill="#8eb74d"/>
+    <rect x="20.00" y="54" width="253.45" height="14" fill="#4988bc"/>
+    <rect x="273.45" y="54" width="40.41" height="14" fill="#e97250"/>
+    <rect x="313.86" y="54" width="26.35" height="14" fill="#e5b039"/>
+    <rect x="340.21" y="54" width="7.92" height="14" fill="#9275d4"/>
+    <rect x="348.13" y="54" width="7.53" height="14" fill="#3ba991"/>
+    <rect x="355.67" y="54" width="3.43" height="14" fill="#8eb74d"/>
     <rect x="359.09" y="54" width="2.25" height="14" fill="#e477a2"/>
     <rect x="361.35" y="54" width="2.11" height="14" fill="#4bb9d6"/>
     <rect x="20" y="90" width="9" height="9" fill="#4988bc"/>
@@ -26,7 +26,7 @@
     <text x="370" y="126" fill="#52667b" text-anchor="end">2.3%</text>
     <rect x="20" y="142" width="9" height="9" fill="#3ba991"/>
     <text x="36" y="152">JavaScript</text>
-    <text x="180" y="152" fill="#52667b" text-anchor="end">2.1%</text>
+    <text x="180" y="152" fill="#52667b" text-anchor="end">2.2%</text>
     <rect x="210" y="142" width="9" height="9" fill="#8eb74d"/>
     <text x="226" y="152">Vim Script</text>
     <text x="370" y="152" fill="#52667b" text-anchor="end">1.0%</text>
