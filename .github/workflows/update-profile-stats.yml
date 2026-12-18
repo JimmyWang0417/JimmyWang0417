@@ -16,17 +16,32 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node --test scripts/contributions.test.mjs
+      - uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/profile-languages-v1
+          key: languages-${{ hashFiles('scripts/contributions.mjs') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            languages-${{ hashFiles('scripts/contributions.mjs') }}-
       - name: Generate local statistics cards
         env:
+          TMPDIR: ${{ runner.temp }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/update_profile_stats.mjs
+      # Save partial progress even when a cold cache hits the hourly API limit.
+      - uses: actions/cache/save@v4
+        if: always()
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/profile-languages-v1
+          key: languages-${{ hashFiles('scripts/contributions.mjs') }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Commit updated cards
         run: |
-          if git diff --quiet -- assets; then
+          if git diff --quiet -- README.md assets; then
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats-*.svg assets/top-languages-*.svg
+          git add README.md assets/github-stats-*.svg assets/top-languages-*.svg
           git commit -m "chore: update profile statistics"
           git push

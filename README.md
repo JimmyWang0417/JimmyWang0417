@@ -195,25 +195,25 @@ I enjoy turning hard algorithmic ideas into concise, reusable code. Most of my w
       <p>
         <img alt="Feature Contributor" src="https://img.shields.io/badge/Role-Feature_Contributor-7C3AED?style=flat-square" />
         <img alt="Linux and AI" src="https://img.shields.io/badge/Focus-Linux_%26_AI-0E7490?style=flat-square" /><br />
-        <img alt="15 commits" src="https://img.shields.io/badge/Contributions-15_commits-16A34A?style=flat-square" />
+        <!-- yan-xiaoo/XJTUToolBox badge --><img alt="58 commits" src="https://img.shields.io/badge/Contributions-58_commits-16A34A?style=flat-square" /><!-- /badge -->
         <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" />
         <img alt="XJTU" src="https://img.shields.io/badge/XJTU-991B1B?style=flat-square" /><br />
         <a href="https://github.com/yan-xiaoo/XJTUToolBox/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/yan-xiaoo/XJTUToolBox?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
         <a href="https://github.com/yan-xiaoo/XJTUToolBox/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/yan-xiaoo/XJTUToolBox?style=flat-square&amp;label=Forks&amp;color=0284C7" /></a>
       </p>
-      <p><a href="https://github.com/yan-xiaoo/XJTUToolBox/commits?author=JimmyWang0417"><strong>View my contributions →</strong></a></p>
+      <p><!-- yan-xiaoo/XJTUToolBox links --><a href="https://github.com/yan-xiaoo/XJTUToolBox/commits?author=JimmyWang0417"><strong>View my contributions →</strong></a> · <a href="https://github.com/yan-xiaoo/XJTUToolBox/pulls?q=is%3Apr%20author%3AJimmyWang0417">14 PRs</a> · <a href="https://github.com/yan-xiaoo/XJTUToolBox/issues?q=is%3Aissue%20author%3AJimmyWang0417">3 issues</a><!-- /links --></p>
     </td>
     <td width="50%" valign="top">
       <p>
         <img alt="Team Member" src="https://img.shields.io/badge/Role-Team_Member-7C3AED?style=flat-square" />
         <img alt="HarmonyOS" src="https://img.shields.io/badge/Focus-HarmonyOS-B45309?style=flat-square" /><br />
-        <img alt="3 issues" src="https://img.shields.io/badge/Contributions-3_issues-16A34A?style=flat-square" />
+        <!-- xjtu-dzhz/dzhz badge --><img alt="4 issues" src="https://img.shields.io/badge/Contributions-4_issues-16A34A?style=flat-square" /><!-- /badge -->
         <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7254B8?style=flat-square&amp;logo=kotlin&amp;logoColor=white" />
         <img alt="XJTU" src="https://img.shields.io/badge/XJTU-991B1B?style=flat-square" /><br />
         <a href="https://github.com/xjtu-dzhz/dzhz/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/xjtu-dzhz/dzhz?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
         <a href="https://github.com/xjtu-dzhz/dzhz/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/xjtu-dzhz/dzhz?style=flat-square&amp;label=Forks&amp;color=0284C7" /></a>
       </p>
-      <p><a href="https://github.com/xjtu-dzhz/dzhz/issues?q=is%3Aissue%20author%3AJimmyWang0417"><strong>View my contributions →</strong></a></p>
+      <p><!-- xjtu-dzhz/dzhz links --><a href="https://github.com/xjtu-dzhz/dzhz/issues?q=is%3Aissue%20author%3AJimmyWang0417"><strong>View my contributions →</strong></a><!-- /links --></p>
     </td>
   </tr>
 </table>

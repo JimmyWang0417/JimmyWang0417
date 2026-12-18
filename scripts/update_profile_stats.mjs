@@ -1,17 +1,22 @@
+import { authoredCommits, languagesFor, pages, renderContribution } from "./contributions.mjs";
+import { tmpdir } from "node:os";
 import fs from "node:fs/promises";
 
 const USER = "JimmyWang0417";
 const headers = { Accept: "application/vnd.github+json", "User-Agent": `${USER}-profile-readme` };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
-async function json(url) {
+async function json(path) {
+  const url = `https://api.github.com/${path}`;
   const response = await fetch(url, { headers });
   if (!response.ok) throw new Error(`${response.status} ${response.statusText}: ${url}`);
-  return response.json();
+  const data = await response.json();
+  if (data.incomplete_results) throw new Error(`Incomplete search: ${url}`);
+  return data;
 }
 
 async function search(query, kind = "issues") {
-  const data = await json(`https://api.github.com/search/${kind}?q=${encodeURIComponent(query)}&per_page=1`);
+  const data = await json(`search/${kind}?q=${encodeURIComponent(query + " is:public")}&per_page=1`);
   return data.total_count;
 }
 
@@ -23,7 +28,9 @@ async function yearlyContributions() {
   const response = await fetch(`https://github.com/users/${USER}/contributions`, { headers: { "User-Agent": headers["User-Agent"] } });
   if (!response.ok) throw new Error(`Unable to load contribution calendar: ${response.status}`);
   const html = await response.text();
-  return Number(html.match(/([\d,]+)\s+contributions?\s+in the last year/i)?.[1]?.replaceAll(",", "") ?? 0);
+  const count = html.match(/([\d,]+)\s+contributions?\s+in the last year/i);
+  if (!count) throw new Error("Missing contribution calendar count");
+  return Number(count[1].replaceAll(",", ""));
 }
 
 // Mirrors github-readme-stats/src/calculateRank.js.
@@ -118,11 +125,11 @@ function languagesSvg(theme, languages) {
     ${rows}`);
 }
 
-const repos = await json(`https://api.github.com/users/${USER}/repos?per_page=100&type=owner`);
-const owned = repos.filter(repo => !repo.fork);
+const repos = [];
+for await (const repo of pages(json, `users/${USER}/repos?type=owner`)) repos.push(repo);
 // github-readme-stats counts stars from all repositories with OWNER affiliation.
 const stars = repos.reduce((sum, repo) => sum + repo.stargazers_count, 0);
-const profile = await json(`https://api.github.com/users/${USER}`);
+const profile = await json(`users/${USER}`);
 const [yearly, commits, prs, issues, reviews] = await Promise.all([
   yearlyContributions(),
   search(`author:${USER}`, "commits"),
@@ -131,18 +138,22 @@ const [yearly, commits, prs, issues, reviews] = await Promise.all([
   search(`reviewed-by:${USER} type:pr`),
 ]);
 
-const languageTotals = new Map();
-for (const repo of owned) {
-  if (!repo.languages_url) continue;
-  const values = await json(repo.languages_url);
-  // The upstream GraphQL query requests the ten largest languages per repository.
-  for (const [name, bytes] of Object.entries(values).slice(0, 10)) languageTotals.set(name, (languageTotals.get(name) ?? 0) + bytes);
+let readme = await fs.readFile("README.md", "utf8");
+for (const repo of ["yan-xiaoo/XJTUToolBox", "xjtu-dzhz/dzhz"]) {
+  let commits = 0;
+  for await (const _ of pages(json, `repos/${repo}/commits?author=${USER}`)) commits++;
+  const prs = await search(`repo:${repo} author:${USER} is:pr`);
+  const issues = await search(`repo:${repo} author:${USER} is:issue`);
+  readme = renderContribution(readme, repo, USER, { commits, prs, issues });
 }
-const totalBytes = [...languageTotals.values()].reduce((a, b) => a + b, 0) || 1;
-const languages = [...languageTotals.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([name, bytes]) => ({ name, ratio: bytes * 100 / totalBytes }));
+
+const history = await authoredCommits(json, USER, repos);
+console.log(`Analyzing ${history.size} unique authored commits`);
+const languages = await languagesFor(json, history, `${tmpdir()}/profile-languages-v1`);
 const data = { yearly, commits, prs, issues, reviews, stars, followers: profile.followers };
 data.rank = rank(data);
 
+await fs.writeFile("README.md", readme);
 await fs.mkdir("assets", { recursive: true });
 for (const theme of ["light", "dark"]) {
   await fs.writeFile(`assets/github-stats-${theme}.svg`, statsSvg(theme, data));
