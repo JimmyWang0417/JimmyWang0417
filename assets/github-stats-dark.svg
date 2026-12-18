@@ -9,10 +9,10 @@
       <path fill="#c5c6ee" d="M12 16v-3h2v-3h3V7h3v3h3v3h2v3h-4v-2h-3v3h-3v-2h-1v1z"/>
       <path fill="#335674" d="M0 24h6v-2h7v1h5v1h5v-2h6v-2h5v2h6v2h6v3H0z"/>
     </g>
-    <text x="20" y="69" font-size="28" font-weight="700" fill="#87e1cf">1,200<tspan dx="8" font-size="14" font-weight="400" fill="#b0bfd7">in the last year</tspan></text>
+    <text x="20" y="69" font-size="28" font-weight="700" fill="#87e1cf">1,201<tspan dx="8" font-size="14" font-weight="400" fill="#b0bfd7">in the last year</tspan></text>
     <path stroke="#303f5d" d="M20 84.5H370M20 153.5H370"/>
     <text x="20" y="110">Commits</text>
-    <text x="180" y="110" text-anchor="end" font-weight="700">655</text>
+    <text x="180" y="110" text-anchor="end" font-weight="700">656</text>
     <text x="210" y="110">Pull requests</text>
     <text x="370" y="110" text-anchor="end" font-weight="700">69</text>
     <text x="20" y="138">Issues</text>

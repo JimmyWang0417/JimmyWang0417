@@ -213,7 +213,7 @@ I enjoy turning hard algorithmic ideas into concise, reusable code. Most of my w
         <a href="https://github.com/xjtu-dzhz/dzhz/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/xjtu-dzhz/dzhz?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
         <a href="https://github.com/xjtu-dzhz/dzhz/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/xjtu-dzhz/dzhz?style=flat-square&amp;label=Forks&amp;color=0284C7" /></a>
       </p>
-      <p><!-- xjtu-dzhz/dzhz links --><a href="https://github.com/xjtu-dzhz/dzhz/issues?q=is%3Aissue%20author%3AJimmyWang0417"><strong>View my contributions →</strong></a> · <a href="https://github.com/xjtu-dzhz/dzhz/discussions?discussions_q=involves%3AJimmyWang0417">3 discussions</a><!-- /links --></p>
+      <p><!-- xjtu-dzhz/dzhz links --><a href="https://github.com/xjtu-dzhz/dzhz/issues?q=is%3Aissue%20author%3AJimmyWang0417"><strong>View my contributions →</strong></a> · <a href="https://github.com/xjtu-dzhz/dzhz/discussions?discussions_q=involves%3AJimmyWang0417">4 discussions</a><!-- /links --></p>
     </td>
   </tr>
 </table>
