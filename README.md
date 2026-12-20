@@ -207,13 +207,13 @@ I enjoy turning hard algorithmic ideas into concise, reusable code. Most of my w
       <p>
         <img alt="Team Member" src="https://img.shields.io/badge/Role-Team_Member-7C3AED?style=flat-square" />
         <img alt="HarmonyOS" src="https://img.shields.io/badge/Focus-HarmonyOS-B45309?style=flat-square" /><br />
-        <!-- xjtu-dzhz/dzhz badge --><img alt="1 PR" src="https://img.shields.io/badge/Contributions-1_PR-16A34A?style=flat-square" /><!-- /badge -->
+        <!-- xjtu-dzhz/dzhz badge --><img alt="13 PRs" src="https://img.shields.io/badge/Contributions-13_PRs-16A34A?style=flat-square" /><!-- /badge -->
         <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7254B8?style=flat-square&amp;logo=kotlin&amp;logoColor=white" />
         <img alt="XJTU" src="https://img.shields.io/badge/XJTU-991B1B?style=flat-square" /><br />
         <a href="https://github.com/xjtu-dzhz/dzhz/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/xjtu-dzhz/dzhz?style=flat-square&amp;label=Stars&amp;color=F59E0B" /></a>
         <a href="https://github.com/xjtu-dzhz/dzhz/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/xjtu-dzhz/dzhz?style=flat-square&amp;label=Forks&amp;color=0284C7" /></a>
       </p>
-      <p><!-- xjtu-dzhz/dzhz links --><a href="https://github.com/xjtu-dzhz/dzhz/pulls?q=is%3Apr%20author%3AJimmyWang0417"><strong>View my contributions →</strong></a> · <a href="https://github.com/xjtu-dzhz/dzhz/issues?q=is%3Aissue%20author%3AJimmyWang0417">6 issues</a> · <a href="https://github.com/xjtu-dzhz/dzhz/discussions?discussions_q=involves%3AJimmyWang0417">6 discussions</a><!-- /links --></p>
+      <p><!-- xjtu-dzhz/dzhz links --><a href="https://github.com/xjtu-dzhz/dzhz/pulls?q=is%3Apr%20author%3AJimmyWang0417"><strong>View my contributions →</strong></a> · <a href="https://github.com/xjtu-dzhz/dzhz/issues?q=is%3Aissue%20author%3AJimmyWang0417">7 issues</a> · <a href="https://github.com/xjtu-dzhz/dzhz/discussions?discussions_q=involves%3AJimmyWang0417">7 discussions</a><!-- /links --></p>
     </td>
   </tr>
 </table>
