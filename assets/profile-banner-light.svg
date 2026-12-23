@@ -1,21 +1,281 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
-  <title id="title">Jimmy Wang</title>
-  <desc id="description">Algorithms, systems, and useful tools</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jimmy Wang — Algorithms, Systems &amp; Useful Tools</title>
+  <desc id="desc">An original animated light-mode developer card with a kinetic algorithmic circuit topology, flowing signal traces, spectrum bars, and rotating focus highlights.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fbff"/><stop offset=".55" stop-color="#eef9fb"/><stop offset="1" stop-color="#e7f8f1"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0891b2"/><stop offset="1" stop-color="#16a34a"/></linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#0f4c5c" stroke-opacity=".055"/></pattern>
-    <radialGradient id="glow"><stop stop-color="#22d3ee" stop-opacity=".16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
-    <clipPath id="clip"><rect width="1200" height="360" rx="28"/></clipPath>
+    <!-- Surface & atmospheric gradients -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8fbff"/>
+      <stop offset=".52" stop-color="#edf7fb"/>
+      <stop offset="1" stop-color="#e5f6f0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#0284c7"/>
+      <stop offset=".52" stop-color="#0891b2"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="accentVert" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#0284c7"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7dd3fc" stop-opacity=".85"/>
+      <stop offset=".5" stop-color="#67e8f9" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#6ee7b7" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="laser" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#0891b2" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset=".65" stop-color="#10b981" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glassPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#e0f2fe" stop-opacity=".42"/>
+    </linearGradient>
+    <radialGradient id="glowRight" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#38bdf8" stop-opacity=".22"/>
+      <stop offset=".55" stop-color="#10b981" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLeft" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#0ea5e9" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle dot matrix pattern -->
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#0f4c5c" fill-opacity=".11"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="360" rx="24"/>
+    </clipPath>
+
+    <style>
+      .sans{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+      .mono{font-family:'JetBrains Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+      /* Top edge laser sweep and ambient aura */
+      .laserSweep{animation:sweepX 6.5s cubic-bezier(.4,0,.2,1) infinite}
+      .auraFloat{animation:breathe 7s ease-in-out infinite}
+      .liveDot{animation:livePulse 2.2s ease-in-out infinite}
+
+      /* Circuit trace data flows */
+      .traceA{stroke-dasharray:26 140;animation:flowA 3.2s linear infinite}
+      .traceB{stroke-dasharray:22 150;animation:flowB 4.1s linear infinite}
+      .traceC{stroke-dasharray:18 120;animation:flowC 2.8s linear infinite}
+      .traceD{stroke-dasharray:24 130;animation:flowD 3.7s linear infinite}
+
+      /* Node and core motion */
+      .coreFloat{animation:floatCore 4.8s ease-in-out infinite}
+      .nodeA{animation:nodeBlink 3.2s ease-in-out infinite}
+      .nodeB{animation:nodeBlink 3.2s ease-in-out infinite;animation-delay:1.1s}
+      .nodeC{animation:nodeBlink 3.2s ease-in-out infinite;animation-delay:2.2s}
+      .orbitSlow{transform-box:fill-box;transform-origin:center;animation:spin 22s linear infinite}
+
+      /* Spectrum telemetry bars */
+      .bar1{transform-box:fill-box;transform-origin:bottom;animation:eq 2.1s ease-in-out infinite}
+      .bar2{transform-box:fill-box;transform-origin:bottom;animation:eq 1.7s ease-in-out infinite;animation-delay:.3s}
+      .bar3{transform-box:fill-box;transform-origin:bottom;animation:eq 2.4s ease-in-out infinite;animation-delay:.6s}
+      .bar4{transform-box:fill-box;transform-origin:bottom;animation:eq 1.9s ease-in-out infinite;animation-delay:.9s}
+      .bar5{transform-box:fill-box;transform-origin:bottom;animation:eq 2.2s ease-in-out infinite;animation-delay:1.2s}
+
+      /* 3-item smooth kinetic ticker (12s loop, item 1 visible at t=0) */
+      .tick1{animation:ticker1 12s ease-in-out infinite}
+      .tick2{animation:ticker2 12s ease-in-out infinite;opacity:0}
+      .tick3{animation:ticker3 12s ease-in-out infinite;opacity:0}
+      .progBar{transform-box:fill-box;transform-origin:left;animation:progress 4s linear infinite}
+
+      @keyframes sweepX{0%{transform:translateX(-380px)}100%{transform:translateX(1320px)}}
+      @keyframes breathe{0%,100%{opacity:.95;transform:scale(1)}50%{opacity:.6;transform:scale(1.06)}}
+      @keyframes livePulse{0%,100%{opacity:1}50%{opacity:.3}}
+      @keyframes flowA{to{stroke-dashoffset:-166}}
+      @keyframes flowB{to{stroke-dashoffset:-172}}
+      @keyframes flowC{to{stroke-dashoffset:138}}
+      @keyframes flowD{to{stroke-dashoffset:-154}}
+      @keyframes floatCore{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+      @keyframes nodeBlink{0%,100%{opacity:1}50%{opacity:.38}}
+      @keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+      @keyframes eq{0%,100%{transform:scaleY(.38)}50%{transform:scaleY(1)}}
+      @keyframes progress{0%{transform:scaleX(0)}90%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
+
+      @keyframes ticker1{
+        0%,27%{opacity:1;transform:translateY(0)}
+        33%,94%{opacity:0;transform:translateY(-10px)}
+        95%{opacity:0;transform:translateY(10px)}
+        100%{opacity:1;transform:translateY(0)}
+      }
+      @keyframes ticker2{
+        0%,28%{opacity:0;transform:translateY(10px)}
+        34%,61%{opacity:1;transform:translateY(0)}
+        67%,100%{opacity:0;transform:translateY(-10px)}
+      }
+      @keyframes ticker3{
+        0%,62%{opacity:0;transform:translateY(10px)}
+        68%,94%{opacity:1;transform:translateY(0)}
+        100%{opacity:0;transform:translateY(-10px)}
+      }
+
+      @media(prefers-reduced-motion:reduce){
+        .laserSweep,.auraFloat,.liveDot,.traceA,.traceB,.traceC,.traceD,.coreFloat,.nodeA,.nodeB,.nodeC,.orbitSlow,
+        .bar1,.bar2,.bar3,.bar4,.bar5,.tick1,.tick2,.tick3,.progBar{animation:none}
+        .tick1{opacity:1;transform:none}
+        .tick2,.tick3{opacity:0}
+      }
+    </style>
   </defs>
-  <g clip-path="url(#clip)">
-    <rect width="1200" height="360" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="358" rx="27" fill="none" stroke="#b8d8df"/><rect width="1200" height="360" fill="url(#grid)"/>
-    <circle cx="1020" cy="52" r="260" fill="url(#glow)"/><circle cx="116" cy="336" r="220" fill="url(#glow)" opacity=".5"/>
-    <rect x="76" y="72" width="7" height="216" rx="3.5" fill="url(#accent)"/>
-    <text x="120" y="151" fill="#102a43" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="64" font-weight="700" letter-spacing="-2">Jimmy Wang</text>
-    <text x="124" y="205" fill="#0e7490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" letter-spacing="1">Algorithms · Systems · Useful Tools</text>
-    <text x="124" y="254" fill="#425b70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20">Competitive programmer and developer at Xi'an Jiaotong University</text>
-    <circle cx="131" cy="291" r="7" fill="#16a34a"/><text x="149" y="297" fill="#64748b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17">learning, building, sharing</text>
-    <g fill="none" stroke-linecap="round"><path d="M886 82h118l38 38v142H886zM1004 82v38h38" stroke="#0e7490" stroke-opacity=".22" stroke-width="2"/><path d="M916 156l31 25-31 25M1008 156l-31 50" stroke="url(#accent)" stroke-width="7"/><path d="M842 279h245" stroke="#0e7490" stroke-opacity=".16" stroke-width="2"/><circle cx="1090" cy="278" r="6" fill="#16a34a" stroke="none"/><circle cx="1112" cy="278" r="6" fill="#0891b2" stroke="none"/></g>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background canvas -->
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#dots)"/>
+
+    <!-- Ambient glowing fields -->
+    <ellipse class="auraFloat" cx="280" cy="178" rx="340" ry="230" fill="url(#glowRight)"/>
+    <ellipse cx="1040" cy="310" rx="260" ry="160" fill="url(#glowLeft)"/>
+
+    <!-- Animated top laser highlight -->
+    <rect class="laserSweep" x="0" y="0" width="340" height="3" fill="url(#laser)"/>
+
+    <!-- Left column: original animated algorithmic circuit & signal board -->
+    <g transform="translate(56 32)">
+      <!-- Chamfered glass module frame -->
+      <path d="M 24 0 H 460 L 484 24 V 272 L 460 296 H 24 L 0 272 V 24 Z" fill="url(#glassPanel)" stroke="#bae6fd" stroke-width="1.4"/>
+
+      <!-- Micro technical corner accents -->
+      <path d="M 12 28 V 12 H 28 M 456 12 H 472 V 28 M 12 268 V 284 H 28 M 456 284 H 472 V 268" fill="none" stroke="#0891b2" stroke-opacity=".5" stroke-width="1.8" stroke-linecap="round"/>
+
+      <!-- Circuit / graph routing base tracks -->
+      <g fill="none" stroke="#0891b2" stroke-opacity=".2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 46 74 H 112 L 146 108 H 196"/>
+        <path d="M 46 218 H 112 L 146 184 H 196"/>
+        <path d="M 46 146 H 178"/>
+        <path d="M 294 146 H 434"/>
+        <path d="M 276 108 H 336 L 370 74 H 434"/>
+        <path d="M 276 184 H 336 L 370 218 H 434"/>
+        <path d="M 236 42 V 92"/>
+        <path d="M 236 200 V 246"/>
+      </g>
+
+      <!-- Animated flowing signal pulses along circuit paths -->
+      <g fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path class="traceA" d="M 46 74 H 112 L 146 108 H 196" stroke="#0284c7"/>
+        <path class="traceB" d="M 46 218 H 112 L 146 184 H 196" stroke="#10b981"/>
+        <path class="traceC" d="M 46 146 H 178" stroke="#0891b2"/>
+        <path class="traceA" d="M 294 146 H 434" stroke="#0284c7"/>
+        <path class="traceD" d="M 276 108 H 336 L 370 74 H 434" stroke="#0891b2"/>
+        <path class="traceB" d="M 276 184 H 336 L 370 218 H 434" stroke="#10b981"/>
+        <path class="traceC" d="M 236 42 V 92" stroke="#0284c7"/>
+      </g>
+
+      <!-- Circuit & graph terminal nodes -->
+      <g>
+        <rect class="nodeA" x="38" y="66" width="16" height="16" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+        <circle cx="46" cy="74" r="3" fill="#0284c7"/>
+
+        <circle class="nodeB" cx="46" cy="146" r="6" fill="#0891b2"/>
+        <circle cx="46" cy="146" r="11" fill="#0891b2" fill-opacity=".14"/>
+
+        <rect class="nodeC" x="38" y="210" width="16" height="16" rx="4" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+        <circle cx="46" cy="218" r="3" fill="#10b981"/>
+
+        <circle class="nodeB" cx="236" cy="42" r="5" fill="#0284c7"/>
+
+        <circle class="nodeC" cx="434" cy="74" r="6" fill="#0891b2"/>
+        <circle cx="434" cy="74" r="11" fill="#0891b2" fill-opacity=".14"/>
+
+        <rect class="nodeA" x="426" y="138" width="16" height="16" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+        <circle cx="434" cy="146" r="3" fill="#0284c7"/>
+
+        <circle class="nodeB" cx="434" cy="218" r="6" fill="#10b981"/>
+        <circle cx="434" cy="218" r="11" fill="#10b981" fill-opacity=".14"/>
+      </g>
+
+      <!-- Central geometric algorithmic core -->
+      <g transform="translate(236 146)">
+        <circle class="orbitSlow" r="66" fill="none" stroke="#0891b2" stroke-opacity=".35" stroke-width="1.4" stroke-dasharray="10 8 3 8"/>
+        <circle r="52" fill="none" stroke="#bae6fd" stroke-width="1.2"/>
+        <g class="coreFloat">
+          <!-- Isometric diamond / processor housing -->
+          <polygon points="0,-42 38,-20 38,20 0,42 -38,20 -38,-20" fill="#ffffff" stroke="url(#accent)" stroke-width="2.6"/>
+          <polygon points="0,-32 29,-15 29,15 0,32 -29,15 -29,-15" fill="url(#accent)" fill-opacity=".09"/>
+          <!-- Clean code mark -->
+          <path d="M-13,-7 L-21,0 L-13,7 M13,-7 L21,0 L13,7 M4,-11 L-4,11" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+
+      <!-- Bottom telemetry strip inside module -->
+      <g transform="translate(30 250)">
+        <!-- Live animated equalizer bars -->
+        <g fill="url(#accentVert)">
+          <rect class="bar1" x="0" y="2" width="4" height="22" rx="2"/>
+          <rect class="bar2" x="8" y="2" width="4" height="22" rx="2"/>
+          <rect class="bar3" x="16" y="2" width="4" height="22" rx="2"/>
+          <rect class="bar4" x="24" y="2" width="4" height="22" rx="2"/>
+          <rect class="bar5" x="32" y="2" width="4" height="22" rx="2"/>
+        </g>
+        <text class="mono" x="48" y="18" font-size="11.5" font-weight="600" letter-spacing="1" fill="#475569">NEG-SSSP · ENGINE</text>
+        <text class="mono" x="424" y="18" text-anchor="end" font-size="11.5" font-weight="700" letter-spacing=".4" fill="#0369a1">O(m log<tspan dy="-4" font-size="8.5">8</tspan><tspan dy="4">n log W) · </tspan><tspan fill="#059669">AC</tspan></text>
+      </g>
+    </g>
+
+    <!-- Right column: identity & kinetic focus -->
+    <g transform="translate(596 46)">
+      <!-- Subtle status pill -->
+      <g>
+        <rect width="272" height="28" rx="14" fill="#ffffff" fill-opacity=".85" stroke="#bae6fd" stroke-width="1.2"/>
+        <circle class="liveDot" cx="17" cy="14" r="4.5" fill="#10b981"/>
+        <circle cx="17" cy="14" r="8" fill="#10b981" fill-opacity=".18"/>
+        <text class="mono" x="32" y="18" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#0369a1">XJTU · SOFTWARE ENGINEERING</text>
+      </g>
+
+      <!-- Hero title -->
+      <text class="sans" x="-2" y="99" font-size="64" font-weight="800" letter-spacing="-2.2" fill="#0f172a">Jimmy Wang</text>
+      <rect x="0" y="120" width="84" height="4" rx="2" fill="url(#accent)"/>
+
+      <!-- Kinetic rotating focus bar (3 cycling focuses) -->
+      <g transform="translate(0 138)">
+        <rect width="544" height="44" rx="11" fill="#ffffff" fill-opacity=".75" stroke="#bae6fd" stroke-width="1.2"/>
+        <rect x="12" y="40.5" width="520" height="2" rx="1" fill="#e2e8f0"/>
+        <rect class="progBar" x="12" y="40.5" width="520" height="2" rx="1" fill="url(#accent)"/>
+
+        <g class="mono" font-size="16.5" font-weight="600" fill="#0e7490">
+          <g class="tick1">
+            <text x="18" y="27.5"><tspan fill="#0284c7" font-weight="800">//</tspan>  Algorithms &amp; Competitive Programming</text>
+          </g>
+          <g class="tick2">
+            <text x="18" y="27.5"><tspan fill="#0891b2" font-weight="800">//</tspan>  Systems, Linux &amp; Developer Tooling</text>
+          </g>
+          <g class="tick3">
+            <text x="18" y="27.5"><tspan fill="#059669" font-weight="800">//</tspan>  Clean Code, Templates &amp; Redstone Logic</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- Personal tagline -->
+      <text class="sans" x="2" y="216" font-size="16.5" fill="#475569">Turning hard algorithmic ideas into concise, reusable code.</text>
+
+      <!-- Minimal skill pills -->
+      <g transform="translate(0 236)" class="mono" font-size="12" font-weight="600">
+        <rect width="62" height="28" rx="8" fill="#0284c7" fill-opacity=".09" stroke="#0284c7" stroke-opacity=".28"/>
+        <text x="31" y="18" text-anchor="middle" fill="#0369a1">C++</text>
+
+        <rect x="72" width="80" height="28" rx="8" fill="#0891b2" fill-opacity=".09" stroke="#0891b2" stroke-opacity=".28"/>
+        <text x="112" y="18" text-anchor="middle" fill="#0e7490">Python</text>
+
+        <rect x="162" width="104" height="28" rx="8" fill="#0f766e" fill-opacity=".08" stroke="#0f766e" stroke-opacity=".26"/>
+        <text x="214" y="18" text-anchor="middle" fill="#0f766e">JavaScript</text>
+
+        <rect x="276" width="72" height="28" rx="8" fill="#059669" fill-opacity=".09" stroke="#059669" stroke-opacity=".28"/>
+        <text x="312" y="18" text-anchor="middle" fill="#047857">Linux</text>
+
+        <rect x="358" width="96" height="28" rx="8" fill="#475569" fill-opacity=".08" stroke="#64748b" stroke-opacity=".28"/>
+        <text x="406" y="18" text-anchor="middle" fill="#334155">AI Agents</text>
+      </g>
+    </g>
   </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="url(#borderGrad)" stroke-width="1.6"/>
 </svg>
