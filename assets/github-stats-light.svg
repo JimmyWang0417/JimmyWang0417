@@ -12,7 +12,7 @@
     <text x="20" y="69" font-size="28" font-weight="700" fill="#106d70">1,235<tspan dx="8" font-size="14" font-weight="400" fill="#52667b">in the last year</tspan></text>
     <path stroke="#cddde9" d="M20 84.5H370M20 153.5H370"/>
     <text x="20" y="110">Commits</text>
-    <text x="180" y="110" text-anchor="end" font-weight="700">668</text>
+    <text x="180" y="110" text-anchor="end" font-weight="700">672</text>
     <text x="210" y="110">Pull requests</text>
     <text x="370" y="110" text-anchor="end" font-weight="700">85</text>
     <text x="20" y="138">Issues</text>
