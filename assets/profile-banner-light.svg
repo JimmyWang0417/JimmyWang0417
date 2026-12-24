@@ -215,8 +215,8 @@
           <rect class="bar4" x="24" y="2" width="4" height="22" rx="2"/>
           <rect class="bar5" x="32" y="2" width="4" height="22" rx="2"/>
         </g>
-        <text class="mono" x="48" y="18" font-size="11" font-weight="600" letter-spacing="1" fill="#475569">DET-SSSP</text>
-        <text class="mono" x="424" y="18" text-anchor="end" font-size="10.5" font-weight="700" letter-spacing=".2" fill="#0369a1">O((m+n loglog n) log<tspan dy="-3.5" font-size="8">2</tspan><tspan dy="3.5">n log(nW)) · </tspan><tspan fill="#059669">AC</tspan></text>
+        <text class="mono" x="46" y="18" font-size="11" font-weight="700" letter-spacing="1.2" fill="#475569">MIKAN</text>
+        <text class="mono" x="424" y="18" text-anchor="end" font-size="10" font-weight="700" letter-spacing=".1" fill="#0369a1">O(n + m log<tspan dy="-3.5" font-size="7.5">3/2</tspan><tspan dy="3.5">n log(nW)/√(loglog n)) · </tspan><tspan fill="#059669">AC</tspan></text>
       </g>
     </g>
 
