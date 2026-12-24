@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg" />
-  <img src="./assets/profile-banner-light.svg" width="100%" alt="Jimmy Wang — algorithms, systems and useful tools" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg?v=2" />
+  <img src="./assets/profile-banner-light.svg?v=2" width="100%" alt="Jimmy Wang — algorithms, systems and useful tools" />
 </picture>
 
 <br />
