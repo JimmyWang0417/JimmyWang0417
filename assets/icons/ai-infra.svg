@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>AI accelerator</title>
+  <path stroke="#0e7490" stroke-width="3" stroke-linecap="round" d="M15 3v42M24 3v42M33 3v42M3 15h42M3 24h42M3 33h42"/>
+  <rect x="7" y="7" width="34" height="34" rx="6" fill="#0e7490"/>
+  <rect x="10" y="10" width="28" height="28" rx="4" stroke="#67e8f9" fill="none"/>
+  <path d="m15 30 5-13 5 13m-8-4h6m5-9h5m-2.5 0v13M28 30h5" fill="none" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.7"/>
+</svg>

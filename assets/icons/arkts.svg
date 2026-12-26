@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>ArkTS</title>
+  <defs>
+    <linearGradient id="blue" x2=".85" y2="1">
+      <stop stop-color="#2862e7"/>
+      <stop offset="1" stop-color="#07348c"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="9" fill="url(#blue)"/>
+  <g font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="#fff">
+    <text x="24" y="19" font-size="17">Ark</text>
+    <text x="24" y="40" font-size="23">TS</text>
+  </g>
+</svg>

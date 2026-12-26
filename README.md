@@ -18,41 +18,60 @@
 
 <table>
   <tr>
-    <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png" width="48" height="48" alt="C++" /><br />
+    <td align="center" width="25%">
+      <img src="./assets/icons/cpp.svg" width="48" height="48" alt="C++" /><br />
       <strong>C++</strong><br /><sub>algorithms &amp; systems</sub>
     </td>
-    <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" width="48" height="48" alt="Python" /><br />
+    <td align="center" width="25%">
+      <img src="./assets/icons/python.svg" width="48" height="48" alt="Python" /><br />
       <strong>Python</strong><br /><sub>automation &amp; tooling</sub>
     </td>
-    <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" width="48" height="48" alt="JavaScript" /><br />
+    <td align="center" width="25%">
+      <img src="./assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" /><br />
       <strong>JavaScript</strong><br /><sub>web &amp; dashboards</sub>
     </td>
-    <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/markdown/markdown.png" width="48" height="48" alt="Markdown" /><br />
-      <strong>Markdown</strong><br /><sub>notes &amp; documentation</sub>
-    </td>
-    <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/linux/linux.png" width="48" height="48" alt="Linux" /><br />
-      <strong>Linux</strong><br /><sub>daily environment</sub>
+    <td align="center" width="25%">
+      <img src="./assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" /><br />
+      <strong>TypeScript</strong><br /><sub>Paseo plugins</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/minecraft-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/icons/minecraft-light.svg" />
-        <img src="./assets/icons/minecraft-light.svg" width="48" height="48" alt="Minecraft" />
-      </picture><br />
-      <strong>Minecraft</strong><br /><sub>redstone &amp; building</sub>
+      <img src="./assets/icons/kotlin.svg" width="48" height="48" alt="Kotlin" /><br />
+      <strong>Kotlin</strong><br /><sub>multiplatform apps</sub>
     </td>
     <td align="center">
-      <img src="https://codeforces.org/s/0/favicon-96x96.png" width="48" height="48" alt="Codeforces" />
-      <br />
-      <strong>Competitive Programming</strong><br /><sub>contests &amp; templates</sub>
+      <img src="./assets/icons/arkts.svg" width="48" height="48" alt="ArkTS" /><br />
+      <strong>ArkTS</strong><br /><sub>native HarmonyOS UI</sub>
     </td>
+    <td align="center">
+      <img src="./assets/icons/harmonyos.svg" width="48" height="48" alt="HarmonyOS" /><br />
+      <strong>HarmonyOS</strong><br /><sub>dzhz port</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/icons/qt.svg" width="48" height="48" alt="PyQt5" /><br />
+      <strong>PyQt5</strong><br /><sub>XJTU desktop tools</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/linux.svg" width="48" height="48" alt="Linux" /><br />
+      <strong>Linux</strong><br /><sub>daily environment</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/icons/nixos.svg" width="48" height="48" alt="NixOS" /><br />
+      <strong>NixOS</strong><br /><sub>flakes &amp; packaging</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/icons/git.svg" width="48" height="48" alt="Git" /><br />
+      <strong>Git</strong><br /><sub>version control</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/icons/githubactions.svg" width="48" height="48" alt="GitHub Actions" /><br />
+      <strong>GitHub Actions</strong><br /><sub>builds &amp; releases</sub>
+    </td>
+  </tr>
+  <tr>
     <td align="center">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/codex-dark.svg" />
@@ -62,12 +81,38 @@
       <strong>Codex</strong><br /><sub>primary coding agent</sub>
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude Code" /><br />
+      <img src="./assets/icons/claude.svg" width="48" height="48" alt="Claude Code" /><br />
       <strong>Claude Code</strong><br /><sub>coding agent</sub>
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/git/F05032" width="48" height="48" alt="Git" /><br />
-      <strong>Git</strong><br /><sub>version control</sub>
+      <img src="./assets/icons/antigravity.svg" width="48" height="48" alt="Antigravity" /><br />
+      <strong>Antigravity</strong><br /><sub>AI coding workspace</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/icons/paseo.svg" width="48" height="48" alt="Paseo" /><br />
+      <strong>Paseo</strong><br /><sub>agent sessions in Feishu</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/codeforces.svg" width="48" height="48" alt="Codeforces" /><br />
+      <strong>Competitive Programming</strong><br /><sub>contests &amp; templates</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/icons/ai-infra.svg" width="48" height="48" alt="AI Infra" /><br />
+      <strong>AI Infra</strong><br /><sub>LLM systems &amp; agents</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/icons/markdown.svg" width="48" height="48" alt="Markdown" /><br />
+      <strong>Markdown</strong><br /><sub>notes &amp; documentation</sub>
+    </td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/minecraft-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/icons/minecraft-light.svg" />
+        <img src="./assets/icons/minecraft-light.svg" width="48" height="48" alt="Minecraft" />
+      </picture><br />
+      <strong>Minecraft</strong><br /><sub>redstone &amp; building</sub>
     </td>
   </tr>
 </table>
@@ -88,6 +133,8 @@ I enjoy turning hard algorithmic ideas into concise, reusable code. Most of my w
 - 🤖 AI coding agents of choice: Codex and Claude Code
 - 🐧 Daily Linux user
 - ⚡ Minecraft redstone enjoyer
+
+I’m using ArkTS to port [岱宗盒子 (dzhz)](https://github.com/xjtu-dzhz/dzhz), a Kotlin Multiplatform campus app, to HarmonyOS. I also [package developer tools for NixOS](https://github.com/JimmyWang0417/nur-packages) and built a [Paseo plugin](https://github.com/JimmyWang0417/paseo-feishu-seance) that lets me continue a coding session from Feishu on my phone.
 
 ## GitHub at a glance
 
