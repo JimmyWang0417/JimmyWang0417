@@ -41,6 +41,10 @@
   </tr>
   <tr>
     <td align="center">
+      <img src="./assets/icons/qt.svg" width="48" height="48" alt="PyQt" /><br />
+      <strong>PyQt</strong><br /><sub>Desktop Apps</sub>
+    </td>
+    <td align="center">
       <img src="./assets/icons/arkts.svg" width="48" height="48" alt="ArkTS" /><br />
       <strong>ArkTS</strong><br /><sub>HarmonyOS APIs</sub>
     </td>
@@ -49,12 +53,8 @@
       <strong>HarmonyOS</strong><br /><sub>Mobile Environment</sub>
     </td>
     <td align="center">
-      <img src="./assets/icons/qt.svg" width="48" height="48" alt="PyQt" /><br />
-      <strong>PyQt</strong><br /><sub>Desktop Apps</sub>
-    </td>
-    <td align="center">
       <img src="./assets/icons/linux.svg" width="48" height="48" alt="Linux" /><br />
-      <strong>Linux</strong><br /><sub>Daily Environment</sub>
+      <strong>Linux</strong><br /><sub>Desktop Environment</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/nixos.svg" width="48" height="48" alt="NixOS" /><br />
