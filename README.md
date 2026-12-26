@@ -20,23 +20,23 @@
   <tr>
     <td align="center" width="20%">
       <img src="./assets/icons/cpp.svg" width="48" height="48" alt="C++" /><br />
-      <strong>C++</strong><br /><sub>Algorithms &amp; systems</sub>
+      <strong>C++</strong><br /><sub>Algorithms &amp; Systems</sub>
     </td>
     <td align="center" width="20%">
       <img src="./assets/icons/python.svg" width="48" height="48" alt="Python" /><br />
-      <strong>Python</strong><br /><sub>Automation &amp; tooling</sub>
+      <strong>Python</strong><br /><sub>Automation &amp; Tooling</sub>
     </td>
     <td align="center" width="20%">
       <img src="./assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" /><br />
-      <strong>JavaScript</strong><br /><sub>Web &amp; dashboards</sub>
+      <strong>JavaScript</strong><br /><sub>Web &amp; Dashboards</sub>
     </td>
     <td align="center" width="20%">
       <img src="./assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" /><br />
-      <strong>TypeScript</strong><br /><sub>Paseo plugins</sub>
+      <strong>TypeScript</strong><br /><sub>Paseo Plugins</sub>
     </td>
     <td align="center" width="20%">
       <img src="./assets/icons/kotlin.svg" width="48" height="48" alt="Kotlin" /><br />
-      <strong>Kotlin</strong><br /><sub>Multiplatform apps</sub>
+      <strong>Kotlin</strong><br /><sub>Multiplatform Apps</sub>
     </td>
   </tr>
   <tr>
@@ -50,15 +50,15 @@
     </td>
     <td align="center">
       <img src="./assets/icons/qt.svg" width="48" height="48" alt="PyQt" /><br />
-      <strong>PyQt</strong><br /><sub>Desktop apps</sub>
+      <strong>PyQt</strong><br /><sub>Desktop Apps</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/linux.svg" width="48" height="48" alt="Linux" /><br />
-      <strong>Linux</strong><br /><sub>Daily environment</sub>
+      <strong>Linux</strong><br /><sub>Daily Environment</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/nixos.svg" width="48" height="48" alt="NixOS" /><br />
-      <strong>NixOS</strong><br /><sub>Flakes &amp; packaging</sub>
+      <strong>NixOS</strong><br /><sub>Flakes &amp; Packaging</sub>
     </td>
   </tr>
   <tr>
@@ -68,41 +68,41 @@
         <source media="(prefers-color-scheme: light)" srcset="./assets/icons/codex-light.svg" />
         <img src="./assets/icons/codex-light.svg" width="48" height="48" alt="Codex" />
       </picture><br />
-      <strong>Codex</strong><br /><sub>Primary coding agent</sub>
+      <strong>Codex</strong><br /><sub>Primary Coding Agent</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/claude.svg" width="48" height="48" alt="Claude Code" /><br />
-      <strong>Claude Code</strong><br /><sub>Coding agent</sub>
+      <strong>Claude Code</strong><br /><sub>Coding Agent</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/antigravity.svg" width="48" height="48" alt="Antigravity" /><br />
-      <strong>Antigravity</strong><br /><sub>AI coding workspace</sub>
+      <strong>Antigravity</strong><br /><sub>AI Coding Workspace</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/paseo.svg" width="48" height="48" alt="Paseo" /><br />
-      <strong>Paseo</strong><br /><sub>Agent orchestration</sub>
+      <strong>Paseo</strong><br /><sub>Agent Orchestration</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/ai-infra.svg" width="48" height="48" alt="AI Infra" /><br />
-      <strong>AI Infra</strong><br /><sub>LLM systems &amp; agents</sub>
+      <strong>AI Infra</strong><br /><sub>LLM Systems &amp; Agents</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img src="./assets/icons/git.svg" width="48" height="48" alt="Git" /><br />
-      <strong>Git</strong><br /><sub>Version control</sub>
+      <strong>Git</strong><br /><sub>Version Control</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/githubactions.svg" width="48" height="48" alt="GitHub Actions" /><br />
-      <strong>GitHub Actions</strong><br /><sub>Builds &amp; releases</sub>
+      <strong>GitHub Actions</strong><br /><sub>Builds &amp; Releases</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/markdown.svg" width="48" height="48" alt="Markdown" /><br />
-      <strong>Markdown</strong><br /><sub>Notes &amp; documentation</sub>
+      <strong>Markdown</strong><br /><sub>Notes &amp; Documentation</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/codeforces.svg" width="48" height="48" alt="Codeforces" /><br />
-      <strong>Competitive Programming</strong><br /><sub>Contests &amp; templates</sub>
+      <strong>Competitive Programming</strong><br /><sub>Contests &amp; Templates</sub>
     </td>
     <td align="center">
       <picture>
@@ -110,7 +110,7 @@
         <source media="(prefers-color-scheme: light)" srcset="./assets/icons/minecraft-light.svg" />
         <img src="./assets/icons/minecraft-light.svg" width="48" height="48" alt="Minecraft" />
       </picture><br />
-      <strong>Minecraft</strong><br /><sub>Redstone &amp; building</sub>
+      <strong>Minecraft</strong><br /><sub>Redstone &amp; Building</sub>
     </td>
   </tr>
 </table>
