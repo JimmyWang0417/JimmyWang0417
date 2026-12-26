@@ -42,11 +42,11 @@
   <tr>
     <td align="center">
       <img src="./assets/icons/arkts.svg" width="48" height="48" alt="ArkTS" /><br />
-      <strong>ArkTS</strong><br /><sub>Native HarmonyOS UI</sub>
+      <strong>ArkTS</strong><br /><sub>HarmonyOS APIs</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/harmonyos.svg" width="48" height="48" alt="HarmonyOS" /><br />
-      <strong>HarmonyOS</strong><br /><sub>Porting dzhz</sub>
+      <strong>HarmonyOS</strong><br /><sub>App Porting</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/qt.svg" width="48" height="48" alt="PyQt" /><br />
@@ -132,7 +132,7 @@ I enjoy turning hard algorithmic ideas into concise, reusable code. Most of my w
 - 🐧 Daily Linux user
 - ⚡ Minecraft redstone enjoyer
 
-I’m using ArkTS to port [岱宗盒子 (dzhz)](https://github.com/xjtu-dzhz/dzhz), a Kotlin Multiplatform campus app, to HarmonyOS. I also [package developer tools for NixOS](https://github.com/JimmyWang0417/nur-packages) and built a [Paseo plugin](https://github.com/JimmyWang0417/paseo-feishu-seance) that lets me continue a coding session from Feishu on my phone.
+I’m [porting 岱宗盒子 (dzhz) to HarmonyOS](https://github.com/JimmyWang0417/dzhz/blob/feat/harmonyos/harmony/README.md). The app reuses Kotlin and Compose screens, with ArkTS handling system features like calendar and file access. I also [package developer tools for NixOS](https://github.com/JimmyWang0417/nur-packages) and built a [Paseo plugin](https://github.com/JimmyWang0417/paseo-feishu-seance) that lets me continue a coding session from Feishu on my phone.
 
 ## GitHub at a glance
 
