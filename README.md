@@ -49,8 +49,8 @@
       <strong>HarmonyOS</strong><br /><sub>dzhz port</sub>
     </td>
     <td align="center">
-      <img src="./assets/icons/qt.svg" width="48" height="48" alt="PyQt5" /><br />
-      <strong>PyQt5</strong><br /><sub>XJTU desktop tools</sub>
+      <img src="./assets/icons/qt.svg" width="48" height="48" alt="PyQt" /><br />
+      <strong>PyQt</strong><br /><sub>desktop apps</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/linux.svg" width="48" height="48" alt="Linux" /><br />
@@ -80,7 +80,7 @@
     </td>
     <td align="center">
       <img src="./assets/icons/paseo.svg" width="48" height="48" alt="Paseo" /><br />
-      <strong>Paseo</strong><br /><sub>agent sessions in Feishu</sub>
+      <strong>Paseo</strong><br /><sub>agent orchestration</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/ai-infra.svg" width="48" height="48" alt="AI Infra" /><br />
