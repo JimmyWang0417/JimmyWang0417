@@ -46,7 +46,7 @@
     </td>
     <td align="center">
       <img src="./assets/icons/harmonyos.svg" width="48" height="48" alt="HarmonyOS" /><br />
-      <strong>HarmonyOS</strong><br /><sub>App Porting</sub>
+      <strong>HarmonyOS</strong><br /><sub>Mobile Environment</sub>
     </td>
     <td align="center">
       <img src="./assets/icons/qt.svg" width="48" height="48" alt="PyQt" /><br />
