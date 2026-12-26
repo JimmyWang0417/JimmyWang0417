@@ -18,28 +18,28 @@
 
 <table>
   <tr>
-    <td align="center" width="25%">
+    <td align="center" width="20%">
       <img src="./assets/icons/cpp.svg" width="48" height="48" alt="C++" /><br />
       <strong>C++</strong><br /><sub>algorithms &amp; systems</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="20%">
       <img src="./assets/icons/python.svg" width="48" height="48" alt="Python" /><br />
       <strong>Python</strong><br /><sub>automation &amp; tooling</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="20%">
       <img src="./assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" /><br />
       <strong>JavaScript</strong><br /><sub>web &amp; dashboards</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="20%">
       <img src="./assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" /><br />
       <strong>TypeScript</strong><br /><sub>Paseo plugins</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center">
+    <td align="center" width="20%">
       <img src="./assets/icons/kotlin.svg" width="48" height="48" alt="Kotlin" /><br />
       <strong>Kotlin</strong><br /><sub>multiplatform apps</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="./assets/icons/arkts.svg" width="48" height="48" alt="ArkTS" /><br />
       <strong>ArkTS</strong><br /><sub>native HarmonyOS UI</sub>
@@ -52,8 +52,6 @@
       <img src="./assets/icons/qt.svg" width="48" height="48" alt="PyQt5" /><br />
       <strong>PyQt5</strong><br /><sub>XJTU desktop tools</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="./assets/icons/linux.svg" width="48" height="48" alt="Linux" /><br />
       <strong>Linux</strong><br /><sub>daily environment</sub>
@@ -61,14 +59,6 @@
     <td align="center">
       <img src="./assets/icons/nixos.svg" width="48" height="48" alt="NixOS" /><br />
       <strong>NixOS</strong><br /><sub>flakes &amp; packaging</sub>
-    </td>
-    <td align="center">
-      <img src="./assets/icons/git.svg" width="48" height="48" alt="Git" /><br />
-      <strong>Git</strong><br /><sub>version control</sub>
-    </td>
-    <td align="center">
-      <img src="./assets/icons/githubactions.svg" width="48" height="48" alt="GitHub Actions" /><br />
-      <strong>GitHub Actions</strong><br /><sub>builds &amp; releases</sub>
     </td>
   </tr>
   <tr>
@@ -92,19 +82,27 @@
       <img src="./assets/icons/paseo.svg" width="48" height="48" alt="Paseo" /><br />
       <strong>Paseo</strong><br /><sub>agent sessions in Feishu</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="./assets/icons/codeforces.svg" width="48" height="48" alt="Codeforces" /><br />
-      <strong>Competitive Programming</strong><br /><sub>contests &amp; templates</sub>
-    </td>
     <td align="center">
       <img src="./assets/icons/ai-infra.svg" width="48" height="48" alt="AI Infra" /><br />
       <strong>AI Infra</strong><br /><sub>LLM systems &amp; agents</sub>
     </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/git.svg" width="48" height="48" alt="Git" /><br />
+      <strong>Git</strong><br /><sub>version control</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/icons/githubactions.svg" width="48" height="48" alt="GitHub Actions" /><br />
+      <strong>GitHub Actions</strong><br /><sub>builds &amp; releases</sub>
+    </td>
     <td align="center">
       <img src="./assets/icons/markdown.svg" width="48" height="48" alt="Markdown" /><br />
       <strong>Markdown</strong><br /><sub>notes &amp; documentation</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/icons/codeforces.svg" width="48" height="48" alt="Codeforces" /><br />
+      <strong>Competitive Programming</strong><br /><sub>contests &amp; templates</sub>
     </td>
     <td align="center">
       <picture>
