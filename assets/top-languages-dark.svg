@@ -4,23 +4,23 @@
   <g fill="#e1eaf8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14">
     <text x="20" y="33" font-size="18" font-weight="700" fill="#fff3d8">Most used languages</text>
     <rect x="20" y="54" width="350" height="14" fill="#303f5d"/>
-    <rect x="20.00" y="54" width="191.05" height="14" fill="#4988bc"/>
-    <rect x="211.05" y="54" width="95.36" height="14" fill="#e97250"/>
-    <rect x="306.42" y="54" width="32.62" height="14" fill="#e5b039"/>
-    <rect x="339.03" y="54" width="10.14" height="14" fill="#9275d4"/>
-    <rect x="349.17" y="54" width="5.96" height="14" fill="#3ba991"/>
-    <rect x="355.14" y="54" width="5.15" height="14" fill="#8eb74d"/>
-    <rect x="360.29" y="54" width="2.58" height="14" fill="#e477a2"/>
-    <rect x="362.87" y="54" width="1.84" height="14" fill="#4bb9d6"/>
+    <rect x="20.00" y="54" width="186.17" height="14" fill="#4988bc"/>
+    <rect x="206.17" y="54" width="101.31" height="14" fill="#e97250"/>
+    <rect x="307.48" y="54" width="31.98" height="14" fill="#e5b039"/>
+    <rect x="339.46" y="54" width="10.07" height="14" fill="#9275d4"/>
+    <rect x="349.53" y="54" width="5.81" height="14" fill="#3ba991"/>
+    <rect x="355.34" y="54" width="5.09" height="14" fill="#8eb74d"/>
+    <rect x="360.43" y="54" width="2.51" height="14" fill="#e477a2"/>
+    <rect x="362.94" y="54" width="1.84" height="14" fill="#4bb9d6"/>
     <rect x="20" y="90" width="9" height="9" fill="#4988bc"/>
     <text x="36" y="100">C++</text>
-    <text x="180" y="100" fill="#b0bfd7" text-anchor="end">54.6%</text>
+    <text x="180" y="100" fill="#b0bfd7" text-anchor="end">53.2%</text>
     <rect x="210" y="90" width="9" height="9" fill="#e97250"/>
     <text x="226" y="100">Kotlin</text>
-    <text x="370" y="100" fill="#b0bfd7" text-anchor="end">27.2%</text>
+    <text x="370" y="100" fill="#b0bfd7" text-anchor="end">28.9%</text>
     <rect x="20" y="116" width="9" height="9" fill="#e5b039"/>
     <text x="36" y="126">Python</text>
-    <text x="180" y="126" fill="#b0bfd7" text-anchor="end">9.3%</text>
+    <text x="180" y="126" fill="#b0bfd7" text-anchor="end">9.1%</text>
     <rect x="210" y="116" width="9" height="9" fill="#9275d4"/>
     <text x="226" y="126">JavaScript</text>
     <text x="370" y="126" fill="#b0bfd7" text-anchor="end">2.9%</text>
