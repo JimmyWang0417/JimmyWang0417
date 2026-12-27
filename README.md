@@ -132,8 +132,6 @@ I enjoy turning hard algorithmic ideas into concise, reusable code. Most of my w
 - 🐧 Daily Linux user
 - ⚡ Minecraft redstone enjoyer
 
-I’m [porting 岱宗盒子 (dzhz) to HarmonyOS](https://github.com/JimmyWang0417/dzhz/blob/feat/harmonyos/harmony/README.md). The app reuses Kotlin and Compose screens, with ArkTS handling system features like calendar and file access. I also [package developer tools for NixOS](https://github.com/JimmyWang0417/nur-packages) and built a [Paseo plugin](https://github.com/JimmyWang0417/paseo-feishu-seance) that lets me continue a coding session from Feishu on my phone.
-
 ## GitHub at a glance
 
 <p align="center">
