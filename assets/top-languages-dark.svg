@@ -4,32 +4,32 @@
   <g fill="#e1eaf8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14">
     <text x="20" y="33" font-size="18" font-weight="700" fill="#fff3d8">Most used languages</text>
     <rect x="20" y="54" width="350" height="14" fill="#303f5d"/>
-    <rect x="20.00" y="54" width="184.61" height="14" fill="#4988bc"/>
-    <rect x="204.61" y="54" width="102.13" height="14" fill="#e97250"/>
-    <rect x="306.74" y="54" width="32.67" height="14" fill="#e5b039"/>
-    <rect x="339.41" y="54" width="10.06" height="14" fill="#9275d4"/>
-    <rect x="349.48" y="54" width="5.78" height="14" fill="#3ba991"/>
-    <rect x="355.26" y="54" width="5.24" height="14" fill="#8eb74d"/>
-    <rect x="360.50" y="54" width="2.49" height="14" fill="#e477a2"/>
-    <rect x="362.99" y="54" width="1.84" height="14" fill="#4bb9d6"/>
+    <rect x="20.00" y="54" width="175.19" height="14" fill="#4988bc"/>
+    <rect x="195.19" y="54" width="114.31" height="14" fill="#e97250"/>
+    <rect x="309.51" y="54" width="31.23" height="14" fill="#e5b039"/>
+    <rect x="340.73" y="54" width="9.61" height="14" fill="#9275d4"/>
+    <rect x="350.34" y="54" width="5.49" height="14" fill="#3ba991"/>
+    <rect x="355.83" y="54" width="4.97" height="14" fill="#8eb74d"/>
+    <rect x="360.80" y="54" width="2.36" height="14" fill="#e477a2"/>
+    <rect x="363.16" y="54" width="1.74" height="14" fill="#4bb9d6"/>
     <rect x="20" y="90" width="9" height="9" fill="#4988bc"/>
     <text x="36" y="100">C++</text>
-    <text x="180" y="100" fill="#b0bfd7" text-anchor="end">52.7%</text>
+    <text x="180" y="100" fill="#b0bfd7" text-anchor="end">50.1%</text>
     <rect x="210" y="90" width="9" height="9" fill="#e97250"/>
     <text x="226" y="100">Kotlin</text>
-    <text x="370" y="100" fill="#b0bfd7" text-anchor="end">29.2%</text>
+    <text x="370" y="100" fill="#b0bfd7" text-anchor="end">32.7%</text>
     <rect x="20" y="116" width="9" height="9" fill="#e5b039"/>
     <text x="36" y="126">Python</text>
-    <text x="180" y="126" fill="#b0bfd7" text-anchor="end">9.3%</text>
+    <text x="180" y="126" fill="#b0bfd7" text-anchor="end">8.9%</text>
     <rect x="210" y="116" width="9" height="9" fill="#9275d4"/>
     <text x="226" y="126">JavaScript</text>
-    <text x="370" y="126" fill="#b0bfd7" text-anchor="end">2.9%</text>
+    <text x="370" y="126" fill="#b0bfd7" text-anchor="end">2.7%</text>
     <rect x="20" y="142" width="9" height="9" fill="#3ba991"/>
     <text x="36" y="152">Nix</text>
-    <text x="180" y="152" fill="#b0bfd7" text-anchor="end">1.7%</text>
+    <text x="180" y="152" fill="#b0bfd7" text-anchor="end">1.6%</text>
     <rect x="210" y="142" width="9" height="9" fill="#8eb74d"/>
     <text x="226" y="152">ArkTS</text>
-    <text x="370" y="152" fill="#b0bfd7" text-anchor="end">1.5%</text>
+    <text x="370" y="152" fill="#b0bfd7" text-anchor="end">1.4%</text>
     <rect x="20" y="168" width="9" height="9" fill="#e477a2"/>
     <text x="36" y="178">Vim Script</text>
     <text x="180" y="178" fill="#b0bfd7" text-anchor="end">0.7%</text>
